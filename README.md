@@ -63,7 +63,7 @@ Once the project has been created locally, create a `.env` file to hold the foll
 ```bash
 # ./.env
 # Default domain for local builds
-CURRENT_DOMAIN = 'https://memorialforest.co.uk'
+CURRENT_DOMAIN = 'https://memorialforestdg.co.uk'
 
 ## These are also set in .github/workflows/astro.yml
 PUBLIC_CANONICAL = 'https://memorialforestdg.github.io'
@@ -112,6 +112,7 @@ All commands are run from the root of the project from a terminal:
 | `npm run dev`             | Starts local dev server at `localhost:4321`      |
 | `npm run build`           | Build your production site to `./dist/`          |
 | `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run check`           | Check the built site for accessibility, links and errors |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
@@ -131,6 +132,26 @@ git pull # pulls from rememberingtogetherdg.github.io
 
 git push # pushes to both rememberingtogetherdg.github.io AND rememberingtogetherdg.mirror
 ```
+
+### Site Checks
+
+Each deployment runs `npm run check` on the built site, and stops if it finds a problem. It checks every page for
+accessibility with [axe](https://github.com/dequelabs/axe-core), and for broken links and JavaScript errors.
+
+To run it on your own machine:
+
+```bash
+npx playwright install chromium # only needed the first time
+npm run build
+npm run check
+```
+
+Automated checks find only some accessibility problems. They can't tell if alt text describes the photo, for example.
+
+### Hidden Pages
+
+The style guide, stories and events sections are online but hidden from search engines and the sitemap.
+To make a section public, remove it from `src/js/hiddenPages.mjs`.
 
 ### Multiple Artifacts Errors
 

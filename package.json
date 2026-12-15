@@ -13,6 +13,7 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "check": "node ./scripts/check-site.mjs",
     "astro": "astro"
   },
   "dependencies": {
@@ -34,6 +35,7 @@
     "purgecss": "6.0.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@types/leaflet": "1.9.12",
     "@typescript-eslint/eslint-plugin": "8.11.0",
     "@typescript-eslint/parser": "8.5.0",
@@ -42,6 +44,7 @@
     "editorconfig": "2.0.0",
     "eslint": "8.57.0",
     "eslint-plugin-astro": "1.2.2",
+    "playwright": "1.66.0",
     "postcss": "8.4.38",
     "postcss-combine-duplicated-selectors": "10.0.3",
     "postcss-combine-media-query": "1.0.1",
