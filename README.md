@@ -95,6 +95,13 @@ npm run build # build the css
 npm run dev   # watch for changes
 ```
 
+### Map Boundary
+
+`public/boundary.json` is the outline of Dumfries and Galloway drawn on the maps, from
+[OpenStreetMap relation 1877232](https://www.openstreetmap.org/relation/1877232)
+(© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)).
+It's saved here because OpenStreetMap's search service refuses requests made while the site is being built.
+
 ## Astro Commands
 
 All commands are run from the root of the project from a terminal:

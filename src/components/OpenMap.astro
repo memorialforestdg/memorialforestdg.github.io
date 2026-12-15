@@ -126,7 +126,7 @@ const {
 <script>
   import L from "leaflet/dist/leaflet";
   import iconImg from "leaflet/dist/images/marker-icon.png";
-  import loadBoundry from "../js/loadBoundry";
+  import loadBoundary from "../js/loadBoundary";
   class OpenMap extends HTMLElement {
     constructor() {
       super();
@@ -168,9 +168,12 @@ const {
       // Add layer to the map
       map.addLayer(layer);
       if (geojson) {
-        loadBoundry(geojson).then((geojson) => {
+        loadBoundary(geojson).then((geojson) => {
+          // The map still works without the boundary
+          if (!geojson) return;
+
           if (geostyle) {
-            L.geoJSON(geojson[0]?.geojson, {
+            L.geoJSON(geojson, {
               style: JSON.parse(geostyle),
             }).addTo(map);
           }
