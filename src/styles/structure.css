@@ -44,12 +44,6 @@ body {
   background-color: var(--brand-surface-1);
 }
 
-@media (max-width: 1280px) {
-  body {
-    max-inline-size: calc( 1280px - 1em);
-  }
-}
-
 main {
   flex: 1 0 auto;
   padding-block-end: 2em;

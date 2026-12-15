@@ -8,6 +8,8 @@ import {type DataEntryMap} from 'astro:content'
 interface Props {
   frontmatter: {
     pageTitle: string
+    metaTitle?: string
+    description?: string
     bannerImage?: string
     bannerHeight?: number
     bannerAlt?: string
@@ -19,6 +21,8 @@ interface Props {
 
 const {
   pageTitle,
+  metaTitle,
+  description,
   bannerImage = '',
   bannerHeight,
   bannerAlt,
@@ -36,6 +40,8 @@ const BannerImage = banner?.default as ImageMetadata
 
 <BaseLayout
   pageTitle={pageTitle}
+  metaTitle={metaTitle}
+  description={description}
   bannerImage={BannerImage}
   bannerHeight={bannerHeight}
   bannerAlt={bannerAlt}

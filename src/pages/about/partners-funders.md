@@ -1,7 +1,9 @@
 ---
 layout: ../../layouts/MDPagesLayout.astro
 pageTitle: Partners & Funders
+description: 'The funders, site partners and community groups behind the Covid memorial for Dumfries and Galloway.'
 bannerImage: '../images/banners/partners-banner.jpg'
+bannerAlt: 'A group of people standing around a young tree in a field.'
 flourishClasses: ['--alder', 'dropcap', '--dc-cerise-800']
 ---
 

@@ -2,8 +2,10 @@
 # Page info
 layout: ../../layouts/LocationsLayout.astro
 pageTitle: Castle Douglas
+metaTitle: 'Visit the Memorial Forest in Castle Douglas'
+description: 'Fifty trees and a granite and oak bench at Threave Nature Reserve, Castle Douglas. Find directions, parking, access and opening times.'
 bannerImage: '../images/banners/castle-douglas-visit-banner.jpg'
-bannerAlt: 'The launching of the forest in Castle Douglas.'
+bannerAlt: 'Rows of newly planted trees in protective tubes on frosty grass under a blue sky.'
 bannerHeight: 350
 flourishClasses: ['--hawthorn', 'dropcap', '--dc-brand-cyan-dk']
 
@@ -33,4 +35,4 @@ __Fifty trees have been planted at Threave Nature Reserve__ as part of <i>The Di
 
 The planting site is just off the walking path connecting the Nature Reserve to Castle Douglas, and the site was chosen to encourage visitors to stop and reflect. A variety of native species which suit the landscape were chosen to complement and support NTS Threave’s wider Landscape Restoration Project.
 
-<!-- <a class="link" href='../events/castle-douglas'><b>See also: </b>Events at the Castle Douglas site.</a> -->
+<!-- <a class="link" href='../events/castle-douglas/'><b>See also: </b>Events at the Castle Douglas site.</a> -->

@@ -6,25 +6,19 @@ import Flourish from '~components/Flourish.astro'
 import Gallery from '~components/Gallery.astro'
 const pageTitle = 'The Story: D&G’s Covid Memorial'
 const bannerAlt =
-  'Remembering Together Phase 1 Workshop, image by Colin Tennant'
+  'Coloured ribbons tied to the Tree of Remembrance, with people writing at a table in the background.'
 const flourishClasses = ['--alder', 'dropcap', '--dc-cerise-800']
 // const collectionId = 'albums'
 // const albumId = ''
 
-// inset gallery
-import img1 from '../../images/4-rememberingtogetherdg_whatdoyouwanttoremember_imagetsbeall_unexpected_garden.jpg'
-import img2 from '../../images/RememberingTogetherDG_Stranraer_10-09-2022_imagetsBeall_09.jpg'
-import img3 from '../../images/RememberingTogetherWBF22LowRes57__ImageColinTennant.jpg'
-import img4 from '../../images/3-RememberingTogetherDG_A-Nurses-Wish_Postcard_imagetsBeall.jpg'
-
-import img5 from '../../images/RememberingTogetherDG_TreePlanting_STRANRAER_72dpi-106.jpg'
-import img6 from '../../images/2-RememberingTogetherDG_Stranraer_Leanne-and-May_10092022_imageGregor.jpg'
-import img7 from '../../images/RememberingTogetherDG_TreePlanting_STRANRAER_72dpi-3.jpg'
-import img8 from '../../images/planting-dumfries.jpg'
+import {insetImages} from '~js/insetImages'
 ---
 
 <BaseLayout
   pageTitle={pageTitle}
+ 
+  description="How communities in Dumfries and Galloway co-created a Covid memorial: over 400 native trees in five places, to remember and honour those we lost."
+ 
   bannerImage={BannerImage}
   bannerAlt={bannerAlt}
 >
@@ -41,11 +35,11 @@ import img8 from '../../images/planting-dumfries.jpg'
             <p>
               <b>The Covid Memorial for Scotland’s Dumfries and Galloway</b> is a
               memorial forest, planted across the region in five locations: <a
-                href="../../visit/castle-douglas">Castle Douglas</a
-              >, <a href="../../visit/dumfries">Dumfries</a>, <a
-                href="../../visit/moffat">Moffat</a
-              >, <a href="../../visit/sanquhar">Sanquhar</a>, and <a
-                href="../../visit/stranraer">Stranraer</a
+                href="../../visit/castle-douglas/">Castle Douglas</a
+              >, <a href="../../visit/dumfries/">Dumfries</a>, <a
+                href="../../visit/moffat/">Moffat</a
+              >, <a href="../../visit/sanquhar/">Sanquhar</a>, and <a
+                href="../../visit/stranraer/">Stranraer</a
               >. Over 400 native trees were planted as a way to remember and
               honour each person who died from COVID-19 in the region.
               Additional trees were planted to represent other types of loss,
@@ -64,7 +58,12 @@ import img8 from '../../images/planting-dumfries.jpg'
             each of Scotland’s 32 local authority areas.
           </p>
           <Gallery
-            images={[img1, img2, img3, img4]}
+            images={[
+                insetImages.unexpectedGarden,
+                insetImages.tyingRibbon,
+                insetImages.writingRibbon,
+                insetImages.nursesWish
+              ]}
             galleryWrapperClasses={'m3 pa-2 bt bb b--desert-300'}
             targetCellHeight={180}
             cellFormat={'square'}
@@ -81,7 +80,7 @@ import img8 from '../../images/planting-dumfries.jpg'
             remember and honour those impacted by Covid.
           </p>
           <p>
-            Between July-December 2022 (<a href="../../about/phase-1">Phase 1</a
+            Between July-December 2022 (<a href="../../about/phase-1/">Phase 1</a
             >), the artists brought a sculptural <i>Tree of Remembrance</i> to large
             public events across D&G, and hosted smaller postcard-making workshops
             and conversational events with community groups – including NHS staff,
@@ -90,7 +89,12 @@ import img8 from '../../images/planting-dumfries.jpg'
             shape of D&G’s Covid Memorial.
           </p>
           <Gallery
-            images={[img5, img6, img7, img8]}
+            images={[
+                insetImages.plantingStranraer,
+                insetImages.postcardTable,
+                insetImages.questionCards,
+                insetImages.plantingDumfries
+              ]}
             galleryWrapperClasses={'m3 pa-2 bt bb b--desert-300'}
             targetCellHeight={180}
             cellFormat={'square'}
@@ -103,7 +107,7 @@ import img8 from '../../images/planting-dumfries.jpg'
             over 800 people from towns and communities across the region.
             Through those conversations, three key elements for the memorial
             emerged, which were then collaboratively developed in <a
-              href="../../about/phase-2">Phase 2</a
+              href="../../about/phase-2/">Phase 2</a
             >: <i>The Dispersed Memorial Forest</i>, a series of Tree Planting
             and Community Gathering events, and an Archive sharing stories of
             loss and resilience from across the region. The artists asked what
@@ -129,8 +133,8 @@ import img8 from '../../images/planting-dumfries.jpg'
           </p>
           <br />
           <b>Learn more about the project:</b>
-          <a href="../../about/phase-1">Phase 1</a> and
-          <a href="../../about/phase-2">Phase 2</a>.
+          <a href="../../about/phase-1/">Phase 1</a> and
+          <a href="../../about/phase-2/">Phase 2</a>.
           <hr />
         </div>
         <!-- <div class="gallery__wrap">

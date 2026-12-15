@@ -1,11 +1,16 @@
 ---
-// nothing yet
+interface Props {
+  // Pages that show the navigation twice need a different label for each
+  label?: string;
+}
+
+const { label = "Main" } = Astro.props;
 ---
 
 <>
-  <nav class="nav__primary w-80 gap-4" aria-label="Main">
+  <nav class="nav__primary w-80 gap-4" aria-label={label}>
     <div>
-      <h3 class="mb-0 f3">Visit</h3>
+      <h2 class="mb-0 f3">Visit</h2>
       <ul class="list flex flex-column pa-0 gap-2">
         <li>
           <a
@@ -13,77 +18,77 @@
             data-astro-prefetch="load"
             href="/visit/">The Dispersed Memorial Forest</a
           >
+          <ul class="list flex flex-column flex-wrap pa-0 ma-0 mt-2 ml-2 gap-2">
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="load"
+                href="/visit/castle-douglas/">Castle Douglas</a
+              >
+            </li>
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="load"
+                href="/visit/dumfries/">Dumfries</a
+              >
+            </li>
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="load"
+                href="/visit/moffat/">Moffat</a
+              >
+            </li>
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="load"
+                href="/visit/sanquhar/">Sanquhar</a
+              >
+            </li>
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="load"
+                href="/visit/stranraer/">Stranraer</a
+              >
+            </li>
+          </ul>
         </li>
-        <ul class="list flex flex-column flex-wrap pa-0 ma-0 ml-2 gap-2">
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="load"
-              href="/visit/castle-douglas">Castle Douglas</a
-            >
-          </li>
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="load"
-              href="/visit/dumfries">Dumfries</a
-            >
-          </li>
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="load"
-              href="/visit/moffat">Moffat</a
-            >
-          </li>
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="load"
-              href="/visit/sanquhar">Sanquhar</a
-            >
-          </li>
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="load"
-              href="/visit/stranraer">Stranraer</a
-            >
-          </li>
-        </ul>
       </ul>
     </div>
     <div>
-      <h3 class="mb-0 f3">About</h3>
+      <h2 class="mb-0 f3">About</h2>
       <ul class="list flex flex-column pa-0 gap-2 flex-grow-1">
         <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/about/the-story">The Story</a
+            href="/about/the-story/">The Story</a
           >
+          <ul class="list flex flex-row flex-wrap pa-0 ma-0 mt-2 gap-2">
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="hover"
+                href="/about/phase-1/">Phase 1</a
+              > &
+            </li>
+            <li>
+              <a
+                class="di-underline-hover"
+                data-astro-prefetch="hover"
+                href="/about/phase-2/">Phase 2</a
+              >
+            </li>
+          </ul>
         </li>
-        <ul class="list flex flex-row flex-wrap pa-0 ma-0 gap-2">
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="hover"
-              href="/about/phase-1">Phase 1</a
-            > &
-          </li>
-          <li>
-            <a
-              class="di-underline-hover"
-              data-astro-prefetch="hover"
-              href="/about/phase-2">Phase 2</a
-            >
-          </li>
-        </ul>
         <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/about/planting-the-forest"
+            href="/about/planting-the-forest/"
           >
             Planting the Forest
           </a>
@@ -92,7 +97,7 @@
            <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/about/making-the-markers"
+            href="/about/making-the-markers/"
           >
             Making the Markers
           </a>
@@ -101,47 +106,47 @@
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/about/the-artists">The Artists</a
+            href="/about/the-artists/">The Artists</a
           >
         </li>
         <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/about/partners-funders">Partners & Funders</a
+            href="/about/partners-funders/">Partners & Funders</a
           >
         </li>
         <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/about/thanks">Thanks & IP</a
+            href="/about/thanks/">Thanks & IP</a
           >
         </li>
       </ul>
     </div>
     <!-- <div>
-      <h3 class="mb-0 f3">Stories</h3>
+      <h2 class="mb-0 f3">Stories</h2>
       <ul class="list flex flex-column pa-0 gap-2 flex-grow-1">
         <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/stories/postcards">Postcards from D&G</a
+            href="/stories/postcards/">Postcards from D&G</a
           >
         </li>
         <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/stories/tree-of-remembrance">Tree of Remembrance</a
+            href="/stories/tree-of-remembrance/">Tree of Remembrance</a
           >
         </li> -->
     <!-- <li>
           <a
             class="di-underline-hover"
             data-astro-prefetch="hover"
-            href="/stories/covid-interviews">Covid Interviews</a
+            href="/stories/covid-interviews/">Covid Interviews</a
           >
         </li> -->
   </nav>

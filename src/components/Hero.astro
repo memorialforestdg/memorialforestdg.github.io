@@ -38,7 +38,7 @@ const {
             </header>
           )
         }
-        <p set:html={text} />
+        <div set:html={text} />
         <a href={linkHref} class={linkClasses.join(" ")} set:html={linkText} />
       </div>
       <div class="hero__cols-right flex flex-column"><slot /></div>

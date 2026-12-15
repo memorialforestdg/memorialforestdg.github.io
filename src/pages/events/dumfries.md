@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Dumfries
+metaTitle: 'Dumfries planting and launch events'
 bannerImage: '../images/banners/dumfries-events-banner.jpg'
-bannerAlt: 'The launching of the forest in Dumfries.'
+bannerAlt: 'Newly planted trees in a meadow, with mature trees behind.'
 bannerHeight: 350
 flourishClasses: ['--holly', 'dropcap', '--dc-brand-purple-dk']
 

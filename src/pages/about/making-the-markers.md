@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/MDPagesLayout.astro
 pageTitle: Making the Markers
+description: 'How the sandstone, granite, oak and bronze markers for the Dispersed Memorial Forest were designed with local people and made.'
 bannerImage: '../images/banners/marker-production-banner.jpg'
-bannerAlt: 'Katie Anderson crafting the markers.'
+bannerAlt: 'A team in protective clothing casting bronze for the markers in a workshop.'
 flourishClasses: ['--alder', 'dropcap', '--dc-cerise-800']
 
 # Gallery info

@@ -116,7 +116,7 @@ const textColorVar = `var(${textColor})`;
             <strong>Google Maps:</strong>
             <a
               class="di-underline-hover"
-              href={`https://www.google.com/maps/dir/?api=1&destination=${lat}+${lon}`}
+              href={`https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}`}
               target="_blank"
             >
               {lat}, {lon}
@@ -167,7 +167,7 @@ const textColorVar = `var(${textColor})`;
                 <li class="info-item phone">
                   <Icon name="material-symbols-light:call" />
                   <div class="item-subject">
-                    <a class="di-underline-hover" href={`tel:${phone}`}>
+                    <a class="di-underline-hover" href={`tel:${phone.replace(/\s/g, '')}`}>
                       {phone}
                     </a>
                   </div>

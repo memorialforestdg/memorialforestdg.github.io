@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Moffat
+metaTitle: 'Moffat planting and launch events'
 bannerImage: '../images/banners/moffat-events-banner.jpg'
-bannerAlt: 'The launching of the forest in Moffat.'
+bannerAlt: 'A red ribbon beside a newly planted tree in a meadow.'
 bannerHeight: 350
 flourishClasses: ['--horsechestnut', 'dropcap', '--dc-brand-orange-dk']
 

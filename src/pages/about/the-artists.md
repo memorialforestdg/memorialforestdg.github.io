@@ -1,12 +1,13 @@
 ---
 layout: ../../layouts/MDPagesLayout.astro
 pageTitle: The Artists
+description: 'The artists t s Beall and Katie Anderson, who co-created the Covid memorial with communities across Dumfries and Galloway.'
 bannerImage: '../images/banners/artists-banner-3.jpg'
-bannerAlt: 'Remembering Together artists for Dumfries & Galloway, (left to right) Katie Anderson, and Dr. t s Beall (Tara).'
+bannerAlt: 'The artists, Katie Anderson (left) and dr t s Beall (right), sitting on an oak bench at one of the memorial sites.'
 flourishClasses: ['--downybirch', 'dropcap', '--dc-munsell-600']
 ---
 
-__Remembering Together Dumfries and Galloway__ commissioned two artists to co-create the Community Covid Memorial with communities across the region, t s Beall and Katie Anderson. Their process began in 2022, speaking to communities, groups, and individuals across the region – asking what they would like to be remembered, and what shape or form a Covid Memorial for D&G might take (<a href="../../about/phase-1">Phase 1</a>, July-Dec 2022). They were then appointed for <a href="../../about/phase-2">Phase 2</a> (July 2023-Sept 2024) to co-create _The Dispersed Memorial Forest_, working with communities across the region.
+__Remembering Together Dumfries and Galloway__ commissioned two artists to co-create the Community Covid Memorial with communities across the region, t s Beall and Katie Anderson. Their process began in 2022, speaking to communities, groups, and individuals across the region – asking what they would like to be remembered, and what shape or form a Covid Memorial for D&G might take (<a href="../../about/phase-1/">Phase 1</a>, July-Dec 2022). They were then appointed for <a href="../../about/phase-2/">Phase 2</a> (July 2023-Sept 2024) to co-create _The Dispersed Memorial Forest_, working with communities across the region.
 <br><br>
 
 <div class="bt pt-3 w-100 b--black-o-20"></div>

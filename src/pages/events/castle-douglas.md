@@ -2,8 +2,9 @@
 # Page info
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: 'Castle Douglas'
+metaTitle: 'Castle Douglas planting and launch events'
 bannerImage: '../images/banners/castle-douglas-events-banner.jpg'
-bannerAlt: 'The launching of the forest in Castle Douglas.'
+bannerAlt: 'Colourful bunting across a meadow of newly planted trees.'
 bannerHeight: 350
 flourishClasses: ['--hawthorn', 'dropcap', '--dc-brand-cyan-dk']
 

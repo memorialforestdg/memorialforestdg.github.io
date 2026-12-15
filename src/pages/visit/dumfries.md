@@ -1,9 +1,11 @@
 ---
 layout: ../../layouts/LocationsLayout.astro
 pageTitle: Dumfries
+metaTitle: 'Visit the Memorial Forest in Dumfries'
+description: 'A one-hour walking loop of six tree plantings across The Crichton and NHS Mountainhall, Dumfries. Find a map, directions and access information.'
 # bannerImage: '../images/RT_Dumfries_Celebration_72dpi-135.jpg'
 bannerImage: '../images/banners/dumfries-visit-banner.jpg'
-bannerAlt: 'The launching of the forest in Dumfries.'
+bannerAlt: 'Crichton Memorial Church among trees, with a group of people walking past.'
 bannerHeight: 350
 flourishClasses: ['--rowan-leaves', 'dropcap', '--dc-brand-purple-dk']
 # Gallery info
@@ -33,9 +35,9 @@ accessible: '– Plantings at The Crichton are close to main pathways. The Cric
 
 __In Dumfries, more than 125 trees are planted__ at six locations across The Crichton Trust and NHS Mountainhall. Altogether, the six plantings create a walking loop which takes approximately one hour to walk, reflecting the one hour for exercise which was allowed during the first Lockdown in the Spring of 2020.
 
-![Illustration of the Dumfries walking route starting at the Crichton Memorial Church.](../../images/DumfriesWalkingLoop.png)
+![Illustrated map of the Dumfries walking loop, numbered from 1 to 6: Crichton Memorial Church, Easterbrook Hall, Dudgeon House, Monreith House, Mountainhall Occupational Health, and Mountainhall Three Road Ends.](../../images/DumfriesWalkingLoop.png)
 
-Each of the six plantings is accompanied by a sandstone marker, and each marker has been inscribed with handwritten stories of loss and resilience gathered on postcards during [Phase 1](../../about/phase-1) of the project, when the idea for the forest was being co-designed.
+Each of the six plantings is accompanied by a sandstone marker, and each marker has been inscribed with handwritten stories of loss and resilience gathered on postcards during [Phase 1](../../about/phase-1/) of the project, when the idea for the forest was being co-designed.
 The six plantings in Dumfries can be found at:
 
 1. <a href="https://maps.app.goo.gl/LMnXBvnKiYz8yxRy8" target="_blank">Crichton Memorial Church</a>
@@ -45,4 +47,4 @@ The six plantings in Dumfries can be found at:
 5. <a href="https://maps.app.goo.gl/hsu6XgyoipbkRTRD6" target="_blank">Occupational Health at NHS Mountainhall Treatment Centre</a>
 6. <a href="https://maps.app.goo.gl/hCNMzrVqzsymcRLV8?g_st=iw" target="_blank">Three Road Ends at Mountainhall Treatment Centre</a>
 
-<!-- <a class="link" href='../events/dumfries'><b>See also: </b>Events at Dumfries sites.</a> -->
+<!-- <a class="link" href='../events/dumfries/'><b>See also: </b>Events at Dumfries sites.</a> -->

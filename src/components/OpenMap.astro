@@ -45,6 +45,7 @@ export interface Popup {
 
 export interface Location {
   id: string;
+  title?: string; // the name of the place, read out by screen readers
   content?: string;
   popup?: Popup;
   lat: number;
@@ -160,7 +161,7 @@ const {
         "https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png",
         {
           attribution:
-            '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap: Tiles by Humanitarian</a>',
+            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap: Tiles by Humanitarian</a>',
           maxZoom: 25,
         },
       );
@@ -202,6 +203,8 @@ const {
           loadIcon = location?.icon ? L.icon(location.icon) : loadIcon;
           const marker = L.marker([location.lat, location.lon], {
             icon: loadIcon,
+            alt: location.title ?? "Memorial Forest site",
+            title: location.title ?? "",
           });
           location?.content &&
             marker.bindPopup(location.content, location?.popup);
@@ -231,8 +234,9 @@ const {
 </script>
 
 <style is:global define:vars={{ height, width }}>
-  .leaflet-control-attribution {
+  .leaflet-container .leaflet-control-attribution {
     font-size: 10px;
+    background: #fff; /* keeps the links readable over any map tile */
   }
 
   .leaflet-popup-content > * {

@@ -4,6 +4,10 @@ import Footer from '../components/Footer.astro'
 import sluggo from '../js/sluggo'
 import CanonicalHead from '../components/CanonicalHead.astro'
 import {Head} from 'astro-capo'
+import {getImage} from 'astro:assets'
+import {isHiddenPage} from '../js/hiddenPages.mjs'
+import {copyImageDetails} from '../js/imageToolkit'
+import defaultSocialImage from '../images/RememberingTogetherDG_imageGregorAnderson_croppedHorizontal.jpg'
 import '../styles/tachyons.css'
 import '../styles/vars.css'
 import '../styles/typography.css'
@@ -17,6 +21,11 @@ import '../styles/molecules/hr.css'
 import '../styles/printstyles.css'
 interface Props {
   pageTitle: string
+  // The title for browser tabs, search results and social media. Defaults to the pageTitle.
+  metaTitle?: string
+  // The description for search results and social media.
+  description?: string
+  noindex?: boolean
   bodyClasses?: string
   bannerImage?: ImageMetadata
   bannerHeight?: number
@@ -25,8 +34,13 @@ interface Props {
   ogThumbnail?: ImageMetadata
 }
 
+const siteName = 'Dispersed Memorial Forest D&G'
+
 const {
   pageTitle,
+  metaTitle = pageTitle,
+  description = 'The Dispersed Memorial Forest is the community Covid memorial for Dumfries and Galloway, Scotland: over 400 native trees planted in five places across the region.',
+  noindex = isHiddenPage(Astro.url.pathname),
   bodyClasses = '',
   bannerImage,
   bannerHeight,
@@ -35,21 +49,33 @@ const {
   ogThumbnail
 } = Astro.props
 
+// Social media needs a full URL, and doesn't reliably support webp or avif
+const socialSource = ogThumbnail ?? bannerImage ?? defaultSocialImage
+const socialWidth = Math.min(1200, copyImageDetails(socialSource).width)
+const socialImage = await getImage({
+  src: socialSource,
+  width: socialWidth,
+  format: 'jpg'
+})
+const socialImageUrl = new URL(socialImage.src, Astro.site ?? Astro.url)
+const socialImageAlt =
+  ogThumbnail || !bannerImage || !bannerAlt
+    ? 'Coloured ribbons tied to the Tree of Remembrance.'
+    : bannerAlt
+
 // og LinkedIn: 1200 x 627    // https://www.linkedin.com/help/linkedin/answer/a521928
 // og FB: 1200 x 630          // https://developers.facebook.com/docs/sharing/webmasters/images/
 // og twitter: 1200 x 675    // https://developer.x.com/en/docs/twitter-for-websites/cards/overview/summary (NOT OG)
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <Head>
     <meta charset="UTF-8" />
-    <title>Dispersed Memorial Forest D&G | {pageTitle}</title>
-    <meta
-      name="description"
-      content="Remembering Together D&G - A Community Covid Memorial for Dumfries and Galloway, Scotland."
-    />
-    <meta name="viewport" content="width=device-width" initial-scale="1.0" />
+    <title>{metaTitle} | {siteName}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="theme-color"
       content="#414449"
@@ -61,20 +87,26 @@ const {
       media="(prefers-color-scheme: dark)"
     />
     <meta
-      name="content-security-policy"
-      content="default-src 'self' https://memorialforestdg.github.io https://memorialforestdg.co.uk https://github.com/memorialforestdg/ https://raw.githubusercontent.com/memorialforestdg/;
-              img-src 'self';
+      http-equiv="content-security-policy"
+      content="default-src 'self';
+              img-src 'self' data: https://*.tile.openstreetmap.fr;
+              media-src 'self' https:;
               style-src 'self' 'unsafe-inline';
               script-src 'self' 'unsafe-inline';
-              frame-src youtube.com player.vimeo.com www.vimeo.com;
+              frame-src https://player.vimeo.com https://w.soundcloud.com;
               object-src 'none';
-              require-trusted-types-for 'script';
-              upgrade-insecure-requests;"
+              base-uri 'self';
+              form-action 'self'"
     />
     <CanonicalHead />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_GB" />
-    <meta property="og:site_name" content="Dispersed Memorial Forest D&G" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={metaTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImageUrl} />
+    <meta property="og:image:alt" content={socialImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="generator" content={Astro.generator} />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />

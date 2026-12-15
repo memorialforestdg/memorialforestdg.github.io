@@ -2,7 +2,7 @@
 layout: ../../layouts/MDPagesLayout.astro
 pageTitle: COVID interviews
 bannerImage: '../images/banners/interviews-banner.png'
-bannerAlt: 'Some postcards.'
+bannerAlt: 'Handwritten messages, including “Your light always shines” and “Remembering how families come together”.'
 flourishClasses: ['--englishoak', 'dropcap', '--dc-sienna-700']
 ---
 

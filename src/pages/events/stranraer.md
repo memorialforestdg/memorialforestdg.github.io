@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Stranraer
+metaTitle: 'Stranraer planting and launch events'
 bannerImage: '../images/banners/stranraer-events-banner.jpg'
-bannerAlt: 'The launching of the forest in Stranraer.'
+bannerAlt: 'The sandstone marker in the community garden, with bunting along the fence.'
 bannerHeight: 350
 flourishClasses: ['--silverbirch', 'dropcap', '--dc-brand-green-dk']
 

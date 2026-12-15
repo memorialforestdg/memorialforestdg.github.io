@@ -1,8 +1,10 @@
 ---
 layout: ../../layouts/LocationsLayout.astro
 pageTitle: Moffat
+metaTitle: 'Visit the Memorial Forest in Moffat'
+description: '125 trees around a circle of stone and bronze at Moffat Community Nature Reserve. Find directions, parking and access information.'
 bannerImage: '../images/banners/moffat-visit-banner-image.jpg'
-bannerAlt: 'The launching of the forest in Moffat.'
+bannerAlt: 'A circle of paving stones surrounded by ribbons and newly planted trees.'
 bannerHeight: 550
 flourishClasses: ['--horsechestnut', 'dropcap', '--dc-brand-orange-dk']
 
@@ -30,4 +32,4 @@ __The Memorial Forest in Moffat__ is part of the Moffat Community Nature Reserve
 
 The Memorial site is marked by paving stones inlaid with bronze, and includes 125 trees planted in a single copse that visitors can walk around and within.
 
-<!-- <a class="link" href='../events/moffat'><b>See also: </b>Events at the Moffat site.</a> -->
+<!-- <a class="link" href='../events/moffat/'><b>See also: </b>Events at the Moffat site.</a> -->

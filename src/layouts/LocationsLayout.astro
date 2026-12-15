@@ -18,6 +18,8 @@ const locations: Location[] = mapLocations
 interface Props {
   frontmatter: {
     pageTitle: string
+    metaTitle?: string
+    description?: string
     bannerImage?: any
     bannerHeight?: number
     bannerAlt?: string
@@ -46,6 +48,8 @@ interface Props {
 
 const {
   pageTitle,
+  metaTitle,
+  description,
   bannerImage,
   bannerHeight = 350,
   bannerAlt,
@@ -80,6 +84,8 @@ const mapHeight = '350px'
 
 <BaseLayout
   pageTitle={pageTitle}
+  metaTitle={metaTitle}
+  description={description}
   bodyClasses="forest-location"
   bannerImage={BannerImageMetadata}
   bannerHeight={bannerHeight}

@@ -169,6 +169,23 @@ function getImageOrientation(
   }
 }
 
+/**
+ * Astro adds the original photo to the site if anything reads its width, height or src.
+ * Reading them from a copy means visitors are only sent the smaller versions.
+ *
+ * @param {ImageMetadata} image
+ * @returns {ImageMetadata}
+ */
+function copyImageDetails(image: ImageMetadata): ImageMetadata {
+  // Astro adds these when it builds the site, and they aren't part of its types.
+  // It needs fsPath to know which original it can leave out.
+  const { clone, fsPath } = image as ImageMetadata & {
+    clone?: ImageMetadata;
+    fsPath?: string;
+  };
+  return clone ? ({ ...clone, fsPath } as ImageMetadata) : image;
+}
+
 async function extractImageData(
   image: ImageMetadata,
   targetCellHeight: number,
@@ -224,6 +241,7 @@ async function extractImageData(
 }
 
 export {
+  copyImageDetails,
   getAlbumImages,
   extrapolateImageDims,
   extractImagePath,

@@ -7,20 +7,19 @@ import BannerImage from '../../images/banners/phase-1-banner.jpg'
 
 const pageTitle = 'Phase 1: Conversations'
 const bannerAlt =
-  'Remembering Together Phase 1 Workshop, image by Colin Tennant'
+  'A person writing a message at the Remembering Together stall, beside the Tree of Remembrance. Image by Colin Tennant.'
 const flourishClasses = ['--aspen', 'dropcap', '--dc-forest-700']
 const collectionId = 'albums'
 const albumId = 'phase_1'
 
-// inset gallery
-import img1 from '../../images/1_phase_1_page_image_1852.jpg'
-import img2 from '../../images/2_phase_1_image_1841.jpg'
-import img3 from '../../images/3_remembering_together_wbf22_colin_tennant.jpg'
-import img4 from '../../images/4_phase_1_page.jpg'
+import {insetImages} from '~js/insetImages'
 ---
 
 <BaseLayout
   pageTitle={pageTitle}
+ 
+  description="In 2022, the artists spoke to around 835 people across Dumfries and Galloway about what they wanted to remember, and what form a Covid memorial might take."
+ 
   bannerImage={BannerImage}
   bannerAlt={bannerAlt}
 >
@@ -57,7 +56,12 @@ import img4 from '../../images/4_phase_1_page.jpg'
               Covid Memorial.
             </p>
             <Gallery
-              images={[img1, img2, img3, img4]}
+              images={[
+                insetImages.lockdownQuestion,
+                insetImages.makingPostcards,
+                insetImages.blockPrinting,
+                insetImages.stall
+              ]}
               galleryWrapperClasses={'m3 pa-2 bt bb b--desert-300'}
               cellFormat={'square'}
               targetCellHeight={180}
@@ -90,7 +94,7 @@ import img4 from '../../images/4_phase_1_page.jpg'
           </Flourish>
           <br />
           <b>Learn more about the project:</b>
-          <a href="../../about/phase-2">Phase 2</a>
+          <a href="../../about/phase-2/">Phase 2</a>
           <hr />
         </div>
         <div class="gallery__wrap">

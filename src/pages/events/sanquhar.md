@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Sanquhar
+metaTitle: 'Sanquhar planting and launch events'
 bannerImage: '../images/banners/sanquhar-events-banner.jpg'
-bannerAlt: 'The launching of the forest in Sanquhar.'
+bannerAlt: 'A young tree with ribbons tied to its supports, with hills behind.'
 bannerHeight: 350
 flourishClasses: ['--rowan-berries', 'dropcap', '--dc-brand-red-dk']
 
