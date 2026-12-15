@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Dumfries
-bannerImage: '../images/banners/dumfres-events-banner.jpg'
+bannerImage: '../images/banners/dumfries-events-banner.jpg'
 bannerAlt: 'The launching of the forest in Dumfries.'
 bannerHeight: 350
 flourishClasses: ['--holly', 'dropcap', '--dc-brand-purple-dk']
@@ -19,4 +19,4 @@ launchAlbumId: dumfries_gathering
 
 Irure officia do dolore cillum ea labore veniam quis ad sint ad non laborum. Duis ipsum velit tempor eiusmod duis. Do aliqua adipisicing do nostrud cillum cupidatat magna anim nisi ad velit excepteur labore.
 
-<a class="link" href='/visit/dumfries'><b>Visit: </b>the Dumfires site.</a>
+<a class="link" href='../../visit/dumfries/'><b>Visit: </b>the Dumfries site.</a>

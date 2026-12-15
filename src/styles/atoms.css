@@ -68,7 +68,7 @@
 }
 
 .poly-2 {
-  /* Slows animateion? add remove after nav animation?
+  /* Slows animation? add remove after nav animation?
     backface-visibility: hidden;
   */
   clip-path: polygon(0% 0%, 50% 1em,100% 0, 100% 66%, 99% 100%, 0.8% 98%, 0% 70%);
@@ -95,8 +95,8 @@
   }
 }
 
-.header-img-gradent {
-  background: var(--header-img-gradent);
+.header-img-gradient {
+  background: var(--header-img-gradient);
 }
 
 pre.code {

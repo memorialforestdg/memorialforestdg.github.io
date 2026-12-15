@@ -2,7 +2,7 @@
 layout: ../../layouts/MDPagesLayout.astro
 pageTitle: Planting the Forest
 bannerImage: '../images/banners/planting-banner.jpg'
-bannerAlt: 'Image of Katie Anderson the crafting of the markers.'
+bannerAlt: 'The planting of the forest.'
 flourishClasses: ['--beech', 'dropcap', '--dc-picton-600']
 
 # Gallery info

@@ -69,7 +69,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ol>
         <li><b>Crichton Memorial Church (this pin)</b></li>
         <li>Easterbrook Hall</li>
@@ -86,7 +86,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries-easterbrook-hall',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ol>
         <li>Crichton Memorial Church</li>
         <li><b>Easterbrook Hall (this pin)</b></li>
@@ -103,7 +103,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries-dudgeon-house',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ol>
         <li>Crichton Memorial Church</li>
         <li>Easterbrook Hall</li>
@@ -120,7 +120,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries-monreith-house',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ol>
         <li>Crichton Memorial Church</li>
         <li>Easterbrook Hall</li>
@@ -137,7 +137,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries-mountainhall-treatment-centre-nhs',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ol>
         <li>Crichton Memorial Church</li>
         <li>Easterbrook Hall</li>
@@ -154,7 +154,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries-three-road-ends',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ol>
         <li>Crichton Memorial Church</li>
         <li>Easterbrook Hall</li>

@@ -52,7 +52,7 @@ function extractImagePath(image: { src: string }): string {
 
 /**
  * Extrapolates the dimensions of an image based on a target in pixels and a flag representing the axis to target.
- * Using named flags, you can calculate against a target the "width" or "height", or "long" or "short" dimensions irriespective of orientation.
+ * Using named flags, you can calculate against a target the "width" or "height", or "long" or "short" dimensions irrespective of orientation.
  *
  * @param {number} targetDim - The target dimension.
  * @param {'long' | 'short' | 'width' | 'height'} axis - The axis to target.
@@ -90,7 +90,7 @@ function extrapolateImageDims(
   }
 
   // LONG & SHORT DIMS
-  // Peg long dimention to target, irrespective of orientation.
+  // Peg long dimension to target, irrespective of orientation.
   if (flag === 'long') {
     if (imageWidth >= imageHeight) {
       // For 'long', if the image is horizontal, fix width to target
@@ -102,7 +102,7 @@ function extrapolateImageDims(
       targetHeight = target;
     }
   }
-  // Peg short dimention to target irrespective of orientation.
+  // Peg short dimension to target irrespective of orientation.
   if (flag === 'short') {
     if (imageWidth >= imageHeight) {
       // For 'short', if the image is horizontal, fix height to target

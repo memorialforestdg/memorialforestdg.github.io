@@ -25,5 +25,5 @@ export default {
         process.cwd() + '/src/styles/**/*.{css}',
         // process.cwd() + '/node_modules/leaflet/dist/leaflet.css',
       ],
-      // css: [], // Don't specify your source css files here as they will be distructively 'purged'.
+      // css: [], // Don't specify your source css files here as they will be destructively 'purged'.
     }

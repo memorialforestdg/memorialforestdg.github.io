@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MDPagesLayout.astro
 pageTitle: Tree of Remembrance
-bannerImage: '../images/banners/tree-of-rememberance-banner.jpg'
+bannerImage: '../images/banners/tree-of-remembrance-banner.jpg'
 bannerAlt: 'Ribbons being tied to the Tree of Remembrance.'
 flourishClasses: ['--englishoak', 'dropcap', '--dc-brand-orange-dk']
 

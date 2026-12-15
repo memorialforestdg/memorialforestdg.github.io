@@ -32,7 +32,7 @@ export const mapLocations = [
   },
   {
     id: 'dumfries',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ul>
         <li>Crichton Memorial Church</li>
         <li>Easterbrook Hall</li>

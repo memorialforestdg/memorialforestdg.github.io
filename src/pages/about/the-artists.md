@@ -6,7 +6,7 @@ bannerAlt: 'Remembering Together artists for Dumfries & Galloway, (left to right
 flourishClasses: ['--downybirch', 'dropcap', '--dc-munsell-600']
 ---
 
-__Remembering Together Dumfries and Galloway__ commissioned two artists to co-create the Community Covid Memorial with communities across the region, t s Beall and Katie Anderson. Their process began in 2022, speaking to communities, groups, and individuals across the region –  asking what they would like to be remembered, and what shape or form a Covid Memorial for D&G might take (<a href="../../about/phase-1">Phase 1</a>, July-Dec 2022). They were then appointed for <a href="../../about/phase-2">Phase 2</a> (July 2023-Sept 2024) to co-create The _Dispersed Memorial Forest_, working with communities across the region.
+__Remembering Together Dumfries and Galloway__ commissioned two artists to co-create the Community Covid Memorial with communities across the region, t s Beall and Katie Anderson. Their process began in 2022, speaking to communities, groups, and individuals across the region – asking what they would like to be remembered, and what shape or form a Covid Memorial for D&G might take (<a href="../../about/phase-1">Phase 1</a>, July-Dec 2022). They were then appointed for <a href="../../about/phase-2">Phase 2</a> (July 2023-Sept 2024) to co-create _The Dispersed Memorial Forest_, working with communities across the region.
 <br><br>
 
 <div class="bt pt-3 w-100 b--black-o-20"></div>
@@ -27,8 +27,8 @@ __Katie Anderson__ is a public artist, working across sculpture, installation, s
 
 ## Thanks
 
-The Artists would like to thank everyone involved in the co-creation of _The Dispersed Memorial Forest_, including: our Site and Community Partners, members of the project’s Steering Group, Remembering Together staff at greenspace Scotland, and the community groups and organisations across D&G who worked with us to host workshops, conversations, and public events.
+The Artists would like to thank everyone involved in the co-creation of _The Dispersed Memorial Forest_, including: our Site and Community Partners, members of the project’s Steering Group, Remembering Together staff at Greenspace Scotland, and the community groups and organisations across D&G who worked with us to host workshops, conversations, and public events.
 
-Special thanks – and with the utmost respect – to everyone who shared their experiences during the pandemic, and stories of loss and resilience. The conversations, ideas, postcards, _Tree of Remembrance_ ribbons shared with us during workshops and public events collaboratively shaped the Memorial Forest.
+Special thanks – and with the utmost respect – to everyone who shared their experiences during the pandemic, and stories of loss and resilience. The conversations, ideas, postcards, and _Tree of Remembrance_ ribbons shared with us during workshops and public events collaboratively shaped the Memorial Forest.
 
 The Memorial Forest has been co-created by you, and would not be possible without your voices, stories, and generous contributions. It has been an honour and a privilege to develop, shape, and deliver D&G’s Covid memorial alongside so many others.

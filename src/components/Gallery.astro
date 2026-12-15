@@ -24,7 +24,7 @@ interface Props {
   images?: Array<ImageMetadata>;
   albumId?: string;
   collectionId?: keyof DataEntryMap;
-  galleryWraperClasses?: string;
+  galleryWrapperClasses?: string;
   galleryUlClasses?: string;
   cellLiClasses?: string;
   cellLinkClasses?: string;
@@ -32,14 +32,14 @@ interface Props {
   cellFormat?: null | "square";
   targetCellHeight?: number;
   targetModalImageLongDim?: number;
-  ramdomize?: boolean;
+  randomize?: boolean;
 }
 
 const {
   images,
   collectionId,
   albumId,
-  galleryWraperClasses = "",
+  galleryWrapperClasses = "",
   galleryUlClasses = "",
   cellLiClasses = "",
   cellLinkClasses = "",
@@ -47,7 +47,7 @@ const {
   cellFormat = null,
   targetCellHeight = 180,
   targetModalImageLongDim = 1100,
-  ramdomize = false,
+  randomize = false,
 } = Astro.props;
 
 let metaPool: MetaPool | null;
@@ -85,7 +85,7 @@ if (!images && collectionId) {
         Logger.warn(`No images found for collection: ${collectionId}`);
       }
 
-      if (ramdomize) {
+      if (randomize) {
         imgs = imgs.sort(() => Math.random() - 0.5);
       }
     } else {
@@ -112,7 +112,7 @@ const targetCellWidthPx =
   cellFormat === "square" ? targetCellHeightPx : "inherit";
 ---
 
-<section class={`gallery ${galleryWraperClasses}`}>
+<section class={`gallery ${galleryWrapperClasses}`}>
   <ul class=`gallery__list ${galleryUlClasses}`>
     {
       await Promise.all(

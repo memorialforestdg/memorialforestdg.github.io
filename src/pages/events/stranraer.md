@@ -19,4 +19,4 @@ launchAlbumId: stranraer_gathering
 
 Irure officia do dolore cillum ea labore veniam quis ad sint ad non laborum. Duis ipsum velit tempor eiusmod duis. Do aliqua adipisicing do nostrud cillum cupidatat magna anim nisi ad velit excepteur labore.
 
-<a class="link" href='../visit/stranraer'><b>Visit: </b>the Stranraer site.</a>
+<a class="link" href='../../visit/stranraer/'><b>Visit: </b>the Stranraer site.</a>

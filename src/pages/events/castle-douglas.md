@@ -20,4 +20,4 @@ launchAlbumId: castle_douglas_gathering
 
 Irure officia do dolore cillum ea labore veniam quis ad sint ad non laborum. Duis ipsum velit tempor eiusmod duis. Do aliqua adipisicing do nostrud cillum cupidatat magna anim nisi ad velit excepteur labore.
 
-<a class="link" href='../visit/castle-douglas'><b>Visit: </b>Castle Douglas</a>
+<a class="link" href='../../visit/castle-douglas/'><b>Visit: </b>Castle Douglas</a>

@@ -27,13 +27,13 @@ tickets: 'Entrance is Free'
 locProviso: 'Opening times and access information may change. Please visit the site partner website listed above or phone ahead for updated information.'
 partners: The Crichton Trust and NHS Dumfries and Galloway
 parking: 'Free car parking is available near The Crichton Memorial Church and at the main car park at NHS Mountainhall Treatment Centre.'
-bathrooms: 'Public restrooms are available in Crichton Central Cafe, and Mountainhall Treatment Centre during regular business hours.'
+bathrooms: 'Public toilets are available in Crichton Central Café and Mountainhall Treatment Centre during regular business hours.'
 accessible: '– Plantings at The Crichton are close to main pathways. The Crichton Memorial Church planting site will potentially be the easiest to access for wheelchair users. <br> – The site at Mountainhall Occupational Health is directly alongside an accessible pathway just behind the Occupational Health Department, near a bench dedicated to NHS Staff. Please note this pathway is on a steep incline. <br>– The Three Road Ends location at Mountainhall requires walking along an uneven grassy pathway and is not suitable for wheelchair users.'
 ---
 
 __In Dumfries, more than 125 trees are planted__ at six locations across The Crichton Trust and NHS Mountainhall. Altogether, the six plantings create a walking loop which takes approximately one hour to walk, reflecting the one hour for exercise which was allowed during the first Lockdown in the Spring of 2020.
 
-![Illustration of the Dumfries walking route starting at the Chrichton Memorial Church.](../../images/DumfriesWalkingLoop.png)
+![Illustration of the Dumfries walking route starting at the Crichton Memorial Church.](../../images/DumfriesWalkingLoop.png)
 
 Each of the six plantings is accompanied by a sandstone marker, and each marker has been inscribed with handwritten stories of loss and resilience gathered on postcards during [Phase 1](../../about/phase-1) of the project, when the idea for the forest was being co-designed.
 The six plantings in Dumfries can be found at:

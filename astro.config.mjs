@@ -12,7 +12,7 @@ import sitemap from '@astrojs/sitemap'
 import robotsTxt from 'astro-robots-txt'
 
 // import { getCurrentNonce } from './src/js/getCurrentNonce'
-// import prebuild from "./src/intergrations/prebuild"; //prebuild()
+// import prebuild from "./src/integrations/prebuild"; //prebuild()
 
 // Lookup the current env definition for the site url
 const siteUrl = process.env.CURRENT_DOMAIN
@@ -84,7 +84,7 @@ export default defineConfig({
     //   workbox: { navigateFallback: '/404' }
     // }),
     purgecss(purgeOpts),
-    // Using @playform/compress for general compression (images html etc.), but useing prugecss first for CSS purge & minification.
+    // Using @playform/compress for general compression (images html etc.), but using purgecss first for CSS purge & minification.
     compress({
       CSS: true,
       HTML: false, // Provided by astro > 2.5
@@ -95,7 +95,7 @@ export default defineConfig({
     compressor({ gzip: false, brotli: true })
   ],
   output: 'static',
-  // Though recomended, you may not need this if you do not use plugins like sitemap and robots. GH Pages will autopopulate this based on the env repo settings.
+  // Though recommended, you may not need this if you do not use plugins like sitemap and robots. GH Pages will autopopulate this based on the env repo settings.
   site: siteUrl,
   vite: {
     logLevel: 'info',

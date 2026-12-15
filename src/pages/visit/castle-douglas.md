@@ -23,7 +23,7 @@ address: 'NTS Threave Nature Reserve, Castle Douglas DG7 1TJ'
 tickets: 'Entrance to the Memorial Forest at Threave NATURE RESERVE is Free.'
 hours: 'Every Day, Dawn to Dusk'
 parking: 'Parking available.'
-bathrooms: 'Restroom facilities are adjacent to the car park.'
+bathrooms: 'Toilets are adjacent to the car park.'
 accessible: 'The Memorial Forest site is a short walk from the main Nature Reserve car park, visible as you arrive by car on the right hand side. From the car park, access is via a level gravel path. Please visit the <a href="https://www.nts.org.uk/visit/places/threave-garden/planning-your-visit">Threave Nature Reserve</a> website or contact them on <a href="tel:01556502575">01556 502575</a> for more information.'
 siteInfo: '<b>Please note that the Memorial Forest is at Threave NATURE RESERVE, which is different from Threave GARDEN AND ESTATE. Entry to the Nature Reserve is free.</b><br/>
 Threave Nature Reserve is just off the A75 and well-signposted from every direction. The road to the nature reserve is directly opposite the B736 roundabout – follow the signs for Kelton Mains or Threave Castle.'
@@ -31,6 +31,6 @@ Threave Nature Reserve is just off the A75 and well-signposted from every direct
 
 __Fifty trees have been planted at Threave Nature Reserve__ as part of <i>The Dispersed Memorial Forest</i>. They are accompanied by a bench made of Dalbeattie granite and oak, with a bronze inset.
 
-The planting site is just off the walking path connecting the Nature Reserve to Castle Douglas, and the site was chosen to  encourage visitors to stop and reflect. A variety of native species which suit the landscape were chosen to complement and support NTS Threave’s wider Landscape Restoration Project.
+The planting site is just off the walking path connecting the Nature Reserve to Castle Douglas, and the site was chosen to encourage visitors to stop and reflect. A variety of native species which suit the landscape were chosen to complement and support NTS Threave’s wider Landscape Restoration Project.
 
 <!-- <a class="link" href='../events/castle-douglas'><b>See also: </b>Events at the Castle Douglas site.</a> -->

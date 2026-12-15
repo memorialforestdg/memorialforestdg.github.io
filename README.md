@@ -39,7 +39,7 @@ npm ci
 ```
 
 Note that this only works when the `package-lock.json` is in place.
-If for what ever reason you have had to remove `package-lock.json`,
+If for whatever reason you have had to remove `package-lock.json`,
 use `npm install` instead.
 
 ### Remotes
@@ -54,11 +54,11 @@ origin  https://github.com/memorialforestdg/memorialforestdg.mirror (push)
 origin  https://github.com/memorialforestdg/memorialforestdg.github.io (push)
 ```
 
-If you do not see these values, then you will need set these remotes up manual.
+If you do not see these values, then you will need to set these remotes up manually.
 
 ### .env
 
-Once the project has been created locally, create a `.env` files to hold the following:
+Once the project has been created locally, create a `.env` file to hold the following:
 
 ```bash
 # ./.env
@@ -85,7 +85,7 @@ npm install
 All changes to this project should be tracked on the "RT" branch.
 
 ```bash
-git chagebranch RT
+git checkout RT
 ```
 
 To build the SASS files, run:

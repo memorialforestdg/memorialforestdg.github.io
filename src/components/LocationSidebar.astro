@@ -8,7 +8,7 @@ function isHttpOrHttpsUrl(url: string): boolean {
 }
 
 function isValidW3WFormat(w3w: string): boolean {
-  // Less then 64 characters and three words separated by dots.
+  // Fewer than 64 characters and three words separated by dots.
   return w3w.length < 64 && /^[a-zA-Z]+\.[a-zA-Z]+\.[a-zA-Z]+$/.test(w3w);
 }
 
@@ -71,7 +71,7 @@ const {
 // Validate w3w format
 if (!isValidW3WFormat(w3w)) {
   throw new Error(
-    `Invalid w3w format (should be three words, seperated buy dots): ${w3w}`,
+    `Invalid w3w format (should be three words, separated by dots): ${w3w}`,
   );
 }
 

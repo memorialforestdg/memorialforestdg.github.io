@@ -21,8 +21,8 @@ interface Props {
   bannerImage?: ImageMetadata
   bannerHeight?: number
   bannerAlt?: string
-  maintenice?: boolean
-  ogThunmbnail?: ImageMetadata
+  maintenance?: boolean
+  ogThumbnail?: ImageMetadata
 }
 
 const {
@@ -31,8 +31,8 @@ const {
   bannerImage,
   bannerHeight,
   bannerAlt,
-  maintenice,
-  ogThunmbnail
+  maintenance,
+  ogThumbnail
 } = Astro.props
 
 // og LinkedIn: 1200 x 627    // https://www.linkedin.com/help/linkedin/answer/a521928
@@ -87,7 +87,7 @@ const {
       bannerImage={bannerImage}
       bannerHeight={bannerHeight}
       bannerAlt={bannerAlt}
-      maintenice={maintenice}
+      maintenance={maintenance}
     />
     <slot />
     <Footer />
