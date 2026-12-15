@@ -1,19 +1,13 @@
 ---
 layout: ../../layouts/MDPagesLayout.astro
-pageTitle: COVID interviews
+pageTitle: Covid interviews
 bannerImage: '../images/banners/interviews-banner.png'
 bannerAlt: 'Handwritten messages, including “Your light always shines” and “Remembering how families come together”.'
 flourishClasses: ['--englishoak', 'dropcap', '--dc-sienna-700']
 ---
 
-__Mollit cillum sint veniam enim labore amet.__ Amet irure do enim irure. Elit exercitation consequat enim eiusmod Lorem. Tempor Lorem commodo do adipisicing non et in et ipsum reprehenderit.
+**As part of co-creating the memorial**, the artists recorded longer conversations with people across Dumfries and Galloway about their experiences of the pandemic. They include stories of loss and of resilience.
 
-Irure officia do dolore cillum ea labore veniam quis ad sint ad non laborum. Duis ipsum velit tempor eiusmod duis. Do aliqua adipisicing do nostrud cillum cupidatat magna anim nisi ad velit excepteur labore.
+The interviews are part of the project's Community Archive, alongside the [postcards](../../stories/postcards/) and the ribbons from the [Tree of Remembrance](../../stories/tree-of-remembrance/).
 
-Qui elit consequat enim nostrud veniam incididunt aliquip voluptate qui ex culpa. In est aliquip ut pariatur. Voluptate aute excepteur cillum magna proident id minim voluptate duis. Incididunt sint nulla sunt culpa consequat enim aute excepteur sint sit est irure. Cillum sint consectetur laboris laborum irure sint excepteur fugiat ut. Qui incididunt exercitation eu ad sit laborum voluptate eiusmod amet est id proident.
-
-Id est Lorem amet eiusmod consequat velit aliquip. Elit sit occaecat ad in. Aute sunt aliquip minim cupidatat dolor incididunt. Sunt labore mollit nisi ex sint occaecat amet ipsum commodo commodo eu.
-
-Anim laboris culpa ex laboris sint tempor esse reprehenderit est exercitation. Sit proident fugiat dolor exercitation mollit elit id nulla. Eu amet duis id ex ipsum commodo mollit minim labore. Nisi aute esse commodo culpa excepteur fugiat irure pariatur anim duis exercitation eiusmod laboris voluptate. Incididunt do irure dolor ex commodo labore reprehenderit fugiat fugiat. Velit aliquip enim excepteur pariatur.
-
-Deserunt elit sunt fugiat laboris esse Lorem incididunt quis eu eiusmod sit. Laboris enim aliqua Lorem do mollit labore occaecat irure ea veniam Lorem. Veniam sint cupidatat dolor ea duis aliquip qui consequat laborum irure qui ut. Sunt non aute ullamco ex.
+With thanks to everyone who shared their story.
