@@ -133,6 +133,30 @@ git pull # pulls from rememberingtogetherdg.github.io
 git push # pushes to both rememberingtogetherdg.github.io AND rememberingtogetherdg.mirror
 ```
 
+### Domains and the 2033 Redirect
+
+<https://memorialforestdg.github.io> is the site's permanent address. Use it for anything that needs to last, such as
+signs, QR codes, and listings on other sites.
+
+We also own three domains, all registered and managed in the same Cloudflare account:
+
+| Domain                        | Until 3 December 2033                 | Expires      |
+| ----------------------------- | ------------------------------------- | ------------ |
+| `memorialforestdg.co.uk`      | Shows the mirror site                 | 3 June 2034  |
+| `rememberingtogetherdg.co.uk` | Redirects to `memorialforestdg.co.uk` | 3 June 2034  |
+| `covidmemorialforest.co.uk`   | Redirects to `memorialforestdg.co.uk` | 30 July 2034 |
+
+On 3 December 2033, six months before the first domains expire, all three start redirecting to the same page on
+`memorialforestdg.github.io`. This is already set up and starts by itself. Each domain has a rule for it in Cloudflare,
+under Rules > Redirect Rules, with the start date written as a Unix timestamp (`2017180800`).
+
+- Keep the domains in Cloudflare, or the redirects will stop working.
+- Keep the mirror up to date until the redirect starts. After that it is no longer needed.
+- If the domains are renewed, the redirects keep working. If they are not, links to them will stop working,
+  and someone else could register the names.
+- Do NOT set a custom domain on the `memorialforestdg.github.io` repo, as GitHub would then redirect the permanent
+  address to that domain.
+
 ### Site Checks
 
 Each deployment runs `npm run check` on the built site, and stops if it finds a problem. It checks every page for
