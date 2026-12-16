@@ -30,4 +30,4 @@ __The Memorial Forest in Sanquhar__ is located at Bell Crescent Park, a playing 
 
 This site includes a small cluster of trees and a beautiful oak bench. Under the bench are sandstone paving stones, and a bronze inset with handwriting gathered during <a href="../../about/phase-1/">Phase 1</a>, “Lockdown Loneliness and Recovering Together.”
 
-<!-- <a class="link" href='../events/sanquhar/'><b>See also: </b>Events at the Sanquhar site.</a> -->
+<a class="link" href='../../events/sanquhar/'><b>See also: </b>Events at the Sanquhar site.</a>

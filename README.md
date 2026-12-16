@@ -150,8 +150,11 @@ Automated checks find only some accessibility problems. They can't tell if alt t
 
 ### Hidden Pages
 
-The style guide, stories and events sections are online but hidden from search engines and the sitemap.
+The style guide and stories sections are online but hidden from search engines and the sitemap.
 To make a section public, remove it from `src/js/hiddenPages.mjs`.
+
+Pages whose file name starts with an underscore aren't published at all, such as `src/pages/stories/_covid-interviews.md`.
+To publish one, remove the underscore.
 
 ### Multiple Artifacts Errors
 

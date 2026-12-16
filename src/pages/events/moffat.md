@@ -2,6 +2,7 @@
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Moffat
 metaTitle: 'Moffat planting and launch events'
+description: 'Photos of the tree planting and the June 2024 community gathering at Moffat Community Nature Reserve, with thanks to those who took part.'
 bannerImage: '../images/banners/moffat-events-banner.jpg'
 bannerAlt: 'A red ribbon beside a newly planted tree in a meadow.'
 bannerHeight: 350

@@ -2,6 +2,7 @@
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Dumfries
 metaTitle: 'Dumfries planting and launch events'
+description: 'Photos of the tree planting and the June 2024 community gathering at The Crichton and NHS Mountainhall, Dumfries, with thanks to those who took part.'
 bannerImage: '../images/banners/dumfries-events-banner.jpg'
 bannerAlt: 'Newly planted trees in a meadow, with mature trees behind.'
 bannerHeight: 350

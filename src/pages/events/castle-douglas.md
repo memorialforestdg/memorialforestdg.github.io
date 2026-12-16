@@ -3,6 +3,7 @@
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: 'Castle Douglas'
 metaTitle: 'Castle Douglas planting and launch events'
+description: 'Photos of the tree planting and the June 2024 community gathering at Threave Nature Reserve, Castle Douglas, with thanks to those who took part.'
 bannerImage: '../images/banners/castle-douglas-events-banner.jpg'
 bannerAlt: 'Colourful bunting across a meadow of newly planted trees.'
 bannerHeight: 350

@@ -3,7 +3,7 @@
  * Search engines are asked not to index them, and they are left out of the sitemap.
  * Remove a section from this list to make it public.
  */
-export const hiddenSections = ['/styleguide', '/stories', '/events']
+export const hiddenSections = ['/styleguide', '/stories']
 
 /**
  * @param {string} pathname - The path of a page, e.g. '/stories/postcards/'

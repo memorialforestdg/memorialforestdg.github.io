@@ -47,4 +47,4 @@ The six plantings in Dumfries can be found at:
 5. <a href="https://maps.app.goo.gl/hsu6XgyoipbkRTRD6" target="_blank">Occupational Health at NHS Mountainhall Treatment Centre</a>
 6. <a href="https://maps.app.goo.gl/hCNMzrVqzsymcRLV8?g_st=iw" target="_blank">Three Road Ends at Mountainhall Treatment Centre</a>
 
-<!-- <a class="link" href='../events/dumfries/'><b>See also: </b>Events at Dumfries sites.</a> -->
+<a class="link" href='../../events/dumfries/'><b>See also: </b>Events at the Dumfries sites.</a>

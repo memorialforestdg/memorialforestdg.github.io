@@ -33,4 +33,4 @@ __The Dispersed Memorial Forest site in Stranraer__ is on the grounds of the Gal
 
 The Community Garden is maintained by volunteers of <a href="https://www.facebook.com/groups/765364053649833/" target="_blank">Incredible Edibles Stranraer</a>, and members of the public are encouraged to pick their own vegetables from the garden while they visit. The garden is an initiative of the D&G Health Board Endowment Fund.
 
-<!-- <a class="link" href='../events/stranraer/'><b>See also: </b>Events at the Stranraer site.</a> -->
+<a class="link" href='../../events/stranraer/'><b>See also: </b>Events at the Stranraer site.</a>

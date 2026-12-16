@@ -2,6 +2,7 @@
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Sanquhar
 metaTitle: 'Sanquhar planting and launch events'
+description: 'Photos of the tree planting and the June 2024 community gathering in Bell Crescent Park, Sanquhar, with thanks to those who took part.'
 bannerImage: '../images/banners/sanquhar-events-banner.jpg'
 bannerAlt: 'A young tree with ribbons tied to its supports, with hills behind.'
 bannerHeight: 350

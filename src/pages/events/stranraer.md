@@ -2,6 +2,7 @@
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Stranraer
 metaTitle: 'Stranraer planting and launch events'
+description: 'Photos of the tree planting and the June 2024 community gathering at Galloway Community Hospital, Stranraer, with thanks to those who took part.'
 bannerImage: '../images/banners/stranraer-events-banner.jpg'
 bannerAlt: 'The sandstone marker in the community garden, with bunting along the fence.'
 bannerHeight: 350
