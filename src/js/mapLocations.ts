@@ -22,8 +22,9 @@ export const defaultCenter = [55.06512,-4.03507]
 export const mapLocations = [
   {
     id: 'castle-douglas',
+    title: 'Castle Douglas: Threave Nature Reserve',
     content:
-      'The Dispersed Memorial Forest:<br/> <a href="../../visit/castle-douglas">Castle Douglas</a> at Threave Nature Reserve.',
+      'The Dispersed Memorial Forest:<br/> <a href="../../visit/castle-douglas/">Castle Douglas</a> at Threave Nature Reserve.',
     popup: {offset: {x: 30, y: -22}},
     lat: 54.933013,
     lon: -3.95709,
@@ -32,7 +33,8 @@ export const mapLocations = [
   },
   {
     id: 'dumfries',
-    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries">Dumfries</a> was planted at six locations to create an aproximate one hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
+    title: 'Dumfries',
+    content: `<p>The Dispersed Memorial Forest in <a href="../../visit/dumfries/">Dumfries</a> was planted at six locations to create an approximately one-hour walking loop, reflecting the one hour of exercise allowed during the first Lockdown, Spring 2020:</p>
       <ul>
         <li>Crichton Memorial Church</li>
         <li>Easterbrook Hall</li>
@@ -49,8 +51,9 @@ export const mapLocations = [
   },
   {
     id: 'moffat',
+    title: 'Moffat: Moffat Community Nature Reserve',
     content:
-      'The Dispersed Memorial Forest:<br/> <a href="../../visit/moffat">Moffat</a> at the Moffat Community Nature Reserve.',
+      'The Dispersed Memorial Forest:<br/> <a href="../../visit/moffat/">Moffat</a> at the Moffat Community Nature Reserve.',
     popup: {offset: {x: 30, y: -22}},
     lat: 55.319197,
     lon: -3.43987,
@@ -59,8 +62,9 @@ export const mapLocations = [
   },
   {
     id: 'sanquhar',
+    title: 'Sanquhar: Bell Crescent Park',
     content:
-      'The Dispersed Memorial Forest:<br/> <a href="../../visit/sanquhar">Sanquhar</a>, near the junction of Bell Crescent and Deer Park Avenue.',
+      'The Dispersed Memorial Forest:<br/> <a href="../../visit/sanquhar/">Sanquhar</a>, near the junction of Bell Crescent and Deer Park Avenue.',
     popup: {offset: {x: 30, y: -22}},
     lat: 55.363505,
     lon: -3.923666,
@@ -69,8 +73,9 @@ export const mapLocations = [
   },
   {
     id: 'stranraer',
+    title: 'Stranraer: Galloway Community Hospital',
     content:
-      'The Dispersed Memorial Forest:<br/> <a href="../../visit/stranraer">Stranraer</a> is found within the Community Garden, behind the Galloway Community Hospital car park.',
+      'The Dispersed Memorial Forest:<br/> <a href="../../visit/stranraer/">Stranraer</a> is found within the Community Garden, behind the Galloway Community Hospital car park.',
     popup: {offset: {x: 30, y: -22}},
     lat: 54.89962,
     lon: -5.020083,

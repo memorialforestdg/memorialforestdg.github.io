@@ -13,6 +13,7 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "check": "node ./scripts/check-site.mjs",
     "astro": "astro"
   },
   "dependencies": {
@@ -28,12 +29,13 @@
     "astro-robots-txt": "1.0.0",
     "astro-seo": "0.8.4",
     "dotenv": "16.4.5",
-    "exif-extract": "github:bnjmnrsh/exif-extract#v0.0.1",
+    "exif-extract": "github:bnjmnrsh/exif-extract#v0.3.1",
     "leaflet": "1.9.4",
     "photoswipe": "5.4.4",
     "purgecss": "6.0.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@types/leaflet": "1.9.12",
     "@typescript-eslint/eslint-plugin": "8.11.0",
     "@typescript-eslint/parser": "8.5.0",
@@ -42,6 +44,7 @@
     "editorconfig": "2.0.0",
     "eslint": "8.57.0",
     "eslint-plugin-astro": "1.2.2",
+    "playwright": "1.66.0",
     "postcss": "8.4.38",
     "postcss-combine-duplicated-selectors": "10.0.3",
     "postcss-combine-media-query": "1.0.1",
@@ -64,7 +67,7 @@
     "typescript": "5.6.3"
   },
   "engines": {
-    "node": ">=20.18.0",
+    "node": ">=22.0.0",
     "npm": ">=10.8.2"
   }
 }

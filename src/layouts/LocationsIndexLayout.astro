@@ -12,6 +12,8 @@ import {type Location} from '~components/OpenMap.astro'
 export interface Props {
   frontmatter: {
     pageTitle: string
+    metaTitle?: string
+    description?: string
     bannerImage?: any
     bannerHeight?: number
     bannerAlt?: string
@@ -23,6 +25,8 @@ export interface Props {
 
 const {
   pageTitle,
+  metaTitle,
+  description,
   bannerImage,
   bannerHeight = 350,
   bannerAlt,
@@ -46,6 +50,8 @@ const mapHeight = '550px'
 
 <BaseLayout
   pageTitle={pageTitle}
+  metaTitle={metaTitle}
+  description={description}
   bodyClasses="forest-location"
   bannerImage={BannerImageMetadata}
   bannerHeight={bannerHeight}
@@ -64,7 +70,7 @@ const mapHeight = '550px'
         controls="true"
         icon={iconOpts}
         locations={locations}
-        geojson={`../boundry.json`}
+        geojson={`../boundary.json`}
         geostyle={{
           fillColor: 'green',
           weight: 2,
@@ -90,7 +96,7 @@ const mapHeight = '550px'
             <Gallery
               collectionId={collectionId}
               albumId={albumId}
-              galleryWraperClasses={'nt-4'}
+              galleryWrapperClasses={'nt-4'}
               galleryUlClasses={'pa-0 list flex flex-wrap gap-2 justify-center'}
               cellLiClasses={'pa-0 ma-0 shadow-hover grow'}
               cellClasses={'pa-0 ma-0 bg-brand-purple br1'}

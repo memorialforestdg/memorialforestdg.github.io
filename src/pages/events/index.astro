@@ -5,18 +5,23 @@ import Flourish from '~/components/Flourish.astro'
 import BaseLayout from '~/layouts/BaseLayout.astro'
 
 import castledouglas from '../../images/banners/castle-douglas-events-banner.jpg'
-import dumfries from '../../images/banners/dumfres-events-banner.jpg'
+import dumfries from '../../images/banners/dumfries-events-banner.jpg'
 import bannerImage from '../../images/banners/events-banner.jpg'
 import moffat from '../../images/banners/moffat-events-banner.jpg'
 import sanquhar from '../../images/banners/sanquhar-events-banner.jpg'
 import stranraer from '../../images/banners/stranraer-events-banner.jpg'
 
 const bannerAlt =
-  'Ribbon image of Remembering Together D&G event, with memory ribbons fluttering in the wind and event visitors gating arround a table in the background.'
+  'Coloured ribbons tied to the Tree of Remembrance, with people writing at a table in the background.'
 const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
 ---
 
-<BaseLayout pageTitle="Events" bannerImage={bannerImage} bannerAlt={bannerAlt}>
+<BaseLayout
+  pageTitle="Events"
+  description="The tree plantings and community gatherings held at the five Memorial Forest sites across Dumfries and Galloway in 2024."
+  bannerImage={bannerImage}
+  bannerAlt={bannerAlt}
+>
   <main id="main">
     <div class="container stack">
       <div class="stack pl-5-ns pr-5-ns pt-4-ns">
@@ -25,9 +30,9 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
         <Flourish classes={flourishClasses}>
           <p>
             <b>Once the sites for the Dispersed Memorial had been identified</b>
-            in <a href="./about/phase-2" class="link">Phase 2</a>, each site
-            held commuinty planting events and a celebration to unveil the
-            markers, complete with music, poetery, food, and of course,
+            in <a href="../about/phase-2/" class="link">Phase 2</a>, each site
+            held community planting events and a celebration to unveil the
+            markers, complete with music, poetry, food, and of course,
             speeches.
           </p>
           <p>Visit the following pages for the full story:</p>
@@ -35,23 +40,22 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
         <div class="cards__wrap">
           <ul class="flex flex-wrap justify-center list pa-0">
             <li class="grow card_wrap">
-              <a href="./castle-douglas">
+              <a href="./castle-douglas/">
                 <Card
                   title="Castle Douglas"
                   imgUrl={castledouglas}
                   alt=""
                   headerHeight="150px"
                   imagePosition="center 17%"
-                  alt="Katie Anderson, and ts Beall"
                   wrapClasses="relative grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1 link  "
-                  headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-                  headingWrapClasses="absolute w-100 pl-3 header-img-gradent"
+                  headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+                  headingWrapClasses="absolute w-100 pl-3 header-img-gradient"
                   headingClasses="f3 brand-yellow-lt ma-2"
                 />
               </a>
             </li>
             <li class="grow card_wrap">
-              <a href="./dumfries">
+              <a href="./dumfries/">
                 <Card
                   title="Dumfries"
                   imgUrl={dumfries}
@@ -59,14 +63,14 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
                   headerHeight="150px"
                   imagePosition="center 17%"
                   wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-                  headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-                  headingWrapClasses="absolute w-100 pl-3 header-img-gradent"
+                  headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+                  headingWrapClasses="absolute w-100 pl-3 header-img-gradient"
                   headingClasses="f3 brand-yellow-lt ma-2"
                 />
               </a>
             </li>
             <li class="grow card_wrap">
-              <a href="./moffat">
+              <a href="./moffat/">
                 <Card
                   title="Moffat"
                   imgUrl={moffat}
@@ -74,14 +78,14 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
                   headerHeight="150px"
                   imagePosition="center 17%"
                   wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-                  headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-                  headingWrapClasses="absolute w-100 pl-3 header-img-gradent"
+                  headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+                  headingWrapClasses="absolute w-100 pl-3 header-img-gradient"
                   headingClasses="f3 brand-yellow-lt ma-2"
                 />
               </a>
             </li>
             <li class="grow card_wrap">
-              <a href="./sanquhar">
+              <a href="./sanquhar/">
                 <Card
                   title="Sanquhar"
                   imgUrl={sanquhar}
@@ -89,14 +93,14 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
                   headerHeight="150px"
                   imagePosition="center 17%"
                   wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-                  headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-                  headingWrapClasses="absolute w-100 pl-3 header-img-gradent"
+                  headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+                  headingWrapClasses="absolute w-100 pl-3 header-img-gradient"
                   headingClasses="f3 brand-yellow-lt ma-2"
                 />
               </a>
             </li>
             <li class="grow card_wrap">
-              <a href="./stranraer">
+              <a href="./stranraer/">
                 <Card
                   title="Stranraer"
                   imgUrl={stranraer}
@@ -104,8 +108,8 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
                   headerHeight="150px"
                   imagePosition="center 17%"
                   wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-                  headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-                  headingWrapClasses="absolute w-100 pl-3 header-img-gradent"
+                  headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+                  headingWrapClasses="absolute w-100 pl-3 header-img-gradient"
                   headingClasses="f3 brand-yellow-lt ma-2"
                 />
               </a>
@@ -114,11 +118,11 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
         </div>
         <div class="aspect-ratio--16x9 pt-2 pb-2">
           <iframe
-            title="vimeo-player"
+            title="Video: Community Gatherings"
             src="https://player.vimeo.com/video/1054191704?h=22d720a2bc"
-            width="100%"
+            width="640"
             height="360"
-            frameborder="0"
+            class="w-100"
             allowfullscreen></iframe>
         </div>
         <hr />

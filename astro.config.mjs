@@ -10,9 +10,10 @@ import purgeOpts from './purgecss.config.mjs'
 import sitemap from '@astrojs/sitemap'
 // import webmanifest from './src/js/webmanifest'
 import robotsTxt from 'astro-robots-txt'
+import {isHiddenPage} from './src/js/hiddenPages.mjs'
 
 // import { getCurrentNonce } from './src/js/getCurrentNonce'
-// import prebuild from "./src/intergrations/prebuild"; //prebuild()
+// import prebuild from "./src/integrations/prebuild"; //prebuild()
 
 // Lookup the current env definition for the site url
 const siteUrl = process.env.CURRENT_DOMAIN
@@ -49,30 +50,10 @@ export default defineConfig({
     icon(),
     relativeLinks(),
     sitemap({
-      filter: (page) =>
-        page !== `${siteUrl}/styleguide` &&
-        page !== `${siteUrl}/styleguide/` &&
-        page !== `${siteUrl}/styleguide/audio-page/` &&
-        page !== `${siteUrl}/styleguide/breadcrumbs-page/` &&
-        page !== `${siteUrl}/styleguide/cards-page/` &&
-        page !== `${siteUrl}/styleguide/flourish-page/` &&
-        page !== `${siteUrl}/styleguide/gallery-page/` &&
-        page !== `${siteUrl}/styleguide/maps-page/` &&
-        page !== `${siteUrl}/styleguide/soundcloud-page/` &&
-        page !== `${siteUrl}/stories` &&
-        page !== `${siteUrl}/stories/` &&
-        page !== `${siteUrl}/stories/covid-interviews/` &&
-        page !== `${siteUrl}/stories/postcards/` &&
-        page !== `${siteUrl}/stories/tree-of-remembrance/`
+      filter: (page) => !isHiddenPage(new URL(page).pathname)
     }),
-    robotsTxt({
-      policy: [
-        {
-          userAgent: '*',
-          disallow: ['/styleguide', '/styleguide/', '/stories', '/stories/']
-        }
-      ]
-    }),
+    // Hidden pages ask not to be indexed with a meta tag, which search engines can only see if they can read the page
+    robotsTxt({policy: [{userAgent: '*', allow: '/'}]}),
     // AstroPWA({
     //   devOptions: {
     //     enabled: true,
@@ -84,7 +65,7 @@ export default defineConfig({
     //   workbox: { navigateFallback: '/404' }
     // }),
     purgecss(purgeOpts),
-    // Using @playform/compress for general compression (images html etc.), but useing prugecss first for CSS purge & minification.
+    // Using @playform/compress for general compression (images html etc.), but using purgecss first for CSS purge & minification.
     compress({
       CSS: true,
       HTML: false, // Provided by astro > 2.5
@@ -95,7 +76,7 @@ export default defineConfig({
     compressor({ gzip: false, brotli: true })
   ],
   output: 'static',
-  // Though recomended, you may not need this if you do not use plugins like sitemap and robots. GH Pages will autopopulate this based on the env repo settings.
+  // Though recommended, you may not need this if you do not use plugins like sitemap and robots. GH Pages will autopopulate this based on the env repo settings.
   site: siteUrl,
   vite: {
     logLevel: 'info',

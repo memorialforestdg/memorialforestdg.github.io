@@ -5,13 +5,13 @@ import type { ImageMetadata } from "astro";
 import { getImage } from "astro:assets";
 
 /**
- * Floursish component
+ * Flourish component
  * Add flourish images from the `/src/images/flourishes` folder as css props, used in background images.
  *
- * All this to load the correct urls so they can be used in CSS custom-properites on backgrounds. :S
+ * All this to load the correct urls so they can be used in CSS custom-properties on backgrounds. :S
  *
- * NOTE:The style declrations are added manually at this time.
- * If you add an image to the `/src/images/flourishes` folder you must also manually add it to the style secetion below.
+ * NOTE:The style declarations are added manually at this time.
+ * If you add an image to the `/src/images/flourishes` folder you must also manually add it to the style section below.
  *
  */
 
@@ -86,7 +86,7 @@ const cssProps = await Promise.all(
         url(${webpImage.src}) 1x type("image/webp"),
         url(${pngImage.src})  1x type("image/png")
       );`;
-    // For browsers that cannna handel image-set.
+    // For browsers that canna handel image-set.
     const fallback = `
     --${filename}-fb : url(${pngImage.src});`;
 
@@ -128,7 +128,7 @@ const cssProps = await Promise.all(
   }
 
   /*
-    The css custom props are generated on the fly by the Flourish component, but you have to manually assign threm below to clases below.
+    The css custom props are generated on the fly by the Flourish component, but you have to manually assign them below to classes below.
     In some respects this is good, as you can finesse the position ect for each image.
   */
 

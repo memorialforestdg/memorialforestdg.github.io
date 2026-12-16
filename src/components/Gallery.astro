@@ -1,5 +1,5 @@
 ---
-import { Picture } from "astro:assets";
+import { getImage, Picture } from "astro:assets";
 import Logger from "../js/logger.js";
 import type { ImageMetadata } from "astro";
 
@@ -11,6 +11,7 @@ import {
 import { z } from "zod";
 import { imageExifMetadata } from "../schemas.js";
 import {
+  copyImageDetails,
   extractImageData,
   // extrapolateImageDims,
   getAlbumImages,
@@ -20,11 +21,17 @@ type ImageExifMetadata = z.infer<typeof imageExifMetadata>;
 
 interface MetaPool extends Array<ImageExifMetadata> {}
 
+// An image with its own alt text
+interface DescribedImage {
+  src: ImageMetadata;
+  alt: string;
+}
+
 interface Props {
-  images?: Array<ImageMetadata>;
+  images?: Array<ImageMetadata | DescribedImage>;
   albumId?: string;
   collectionId?: keyof DataEntryMap;
-  galleryWraperClasses?: string;
+  galleryWrapperClasses?: string;
   galleryUlClasses?: string;
   cellLiClasses?: string;
   cellLinkClasses?: string;
@@ -32,14 +39,14 @@ interface Props {
   cellFormat?: null | "square";
   targetCellHeight?: number;
   targetModalImageLongDim?: number;
-  ramdomize?: boolean;
+  randomize?: boolean;
 }
 
 const {
   images,
   collectionId,
   albumId,
-  galleryWraperClasses = "",
+  galleryWrapperClasses = "",
   galleryUlClasses = "",
   cellLiClasses = "",
   cellLinkClasses = "",
@@ -47,11 +54,11 @@ const {
   cellFormat = null,
   targetCellHeight = 180,
   targetModalImageLongDim = 1100,
-  ramdomize = false,
+  randomize = false,
 } = Astro.props;
 
 let metaPool: MetaPool | null;
-let imgs: Array<ImageMetadata> | [] = [];
+let imgs: Array<ImageMetadata | DescribedImage> = [];
 let collection: CollectionEntry<keyof DataEntryMap>;
 
 if (!images && !collectionId) {
@@ -85,7 +92,7 @@ if (!images && collectionId) {
         Logger.warn(`No images found for collection: ${collectionId}`);
       }
 
-      if (ramdomize) {
+      if (randomize) {
         imgs = imgs.sort(() => Math.random() - 0.5);
       }
     } else {
@@ -112,11 +119,13 @@ const targetCellWidthPx =
   cellFormat === "square" ? targetCellHeightPx : "inherit";
 ---
 
-<section class={`gallery ${galleryWraperClasses}`}>
+<section class={`gallery ${galleryWrapperClasses}`}>
   <ul class=`gallery__list ${galleryUlClasses}`>
     {
       await Promise.all(
-        imgs.map(async (image) => {
+        imgs.map(async (item) => {
+          const image = copyImageDetails("alt" in item ? item.src : item);
+          const alt = "alt" in item ? item.alt : undefined;
           const { metadata, lightboxDims, thumbDims, dominantColor } =
             await extractImageData(
               image,
@@ -124,17 +133,22 @@ const targetCellWidthPx =
               targetModalImageLongDim,
               metaPool ?? [],
             );
+          // Large enough for high resolution screens, without sending the original photo
+          const lightboxImage = await getImage({
+            src: image,
+            format: "webp",
+            width: Math.min(image.width, lightboxDims.width * 2),
+          });
           return (
             <li
               class={`cell_li  ${cellLiClasses}`}
               style={`--dominantColor: ${dominantColor};`}
             >
               <a
-                href={image.src}
+                href={lightboxImage.src}
                 class={`cell_link  ${cellLinkClasses}`}
                 data-pswp-width={lightboxDims.width}
                 data-pswp-height={lightboxDims.height}
-                rel="prefetch"
                 target="_blank"
                 data-cropped="true"
               >
@@ -143,10 +157,11 @@ const targetCellWidthPx =
                   src={image}
                   formats={["avif", "webp"]}
                   alt={
+                    alt ||
                     metadata?.AltTextAccessibility ||
                     metadata?.Description ||
                     collection?.data?.description ||
-                    "gallery image"
+                    "Photo from the Dispersed Memorial Forest project"
                   }
                   densities={[1.5, 2]}
                   width={thumbDims.width}

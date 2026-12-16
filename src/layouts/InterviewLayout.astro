@@ -9,6 +9,8 @@ import Audio from '../components/Audio.astro'
 interface Props {
   frontmatter: {
     pageTitle: string
+    metaTitle?: string
+    description?: string
     bannerImage?: string
     bannerHeight?: number
     bannerAlt?: string
@@ -24,6 +26,8 @@ interface Props {
 
 const {
   pageTitle,
+  metaTitle,
+  description,
   bannerImage = '',
   bannerHeight,
   bannerAlt,
@@ -59,6 +63,8 @@ const playerConfig = {
 
 <BaseLayout
   pageTitle={pageTitle}
+  metaTitle={metaTitle}
+  description={description}
   bannerImage={BannerImage}
   bannerHeight={bannerHeight}
   bannerAlt={bannerAlt}
@@ -79,7 +85,7 @@ const playerConfig = {
                 <Gallery
                   collectionId={collectionId}
                   albumId={albumId}
-                  galleryWraperClasses={'nt-4'}
+                  galleryWrapperClasses={'nt-4'}
                   galleryUlClasses={
                     'pa-0 list flex flex-wrap gap-2 justify-center'
                   }

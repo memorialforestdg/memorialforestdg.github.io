@@ -4,7 +4,7 @@ import Card from '../../components/Card.astro'
 const bannerImage =
   '../images/RememberingTogetherDG_imageGregorAnderson_croppedHorizontal.jpg'
 const bannerAlt =
-  'Ribbon image of Remembering Together D&G event, with memory ribbons fluttering in the wind and event visitors gating arround a table in the background.'
+  'Coloured ribbons tied to the Tree of Remembrance, with people writing at a table in the background.'
 import castledouglas from '../../images/banners/castle-douglas-visit-banner.jpg'
 import dumfries from '../../images/banners/dumfries-visit-banner.jpg'
 import moffat from '../../images/banners/moffat-visit-banner.jpg'
@@ -14,6 +14,8 @@ const flourishClasses = ['--greywillow', 'dropcap', '--dc-cerise-800']
 
 const frontmatter = {
   pageTitle: 'Visit',
+  metaTitle: 'Visit the Memorial Forest',
+  description: 'Find the five Memorial Forest sites in Castle Douglas, Dumfries, Moffat, Sanquhar and Stranraer, with maps and directions.',
   bannerImage,
   bannerHeight: 350,
   bannerAlt,
@@ -28,16 +30,16 @@ const frontmatter = {
 
   <p>
     <b>The Memorial Forest is planted</b>
-    across Dumfries and Galloway in <a class="link" href="./castle-douglas"
+    across Dumfries and Galloway in <a class="link" href="./castle-douglas/"
       >Castle Douglas</a
-    >, <a class="link" href="./dumfries">Dumfries</a>, <a
+    >, <a class="link" href="./dumfries/">Dumfries</a>, <a
       class="link"
-      href="./moffat">Moffat</a
-    >, <a class="link" href="./sanquhar">Sanquhar</a>, and <a
+      href="./moffat/">Moffat</a
+    >, <a class="link" href="./sanquhar/">Sanquhar</a>, and <a
       class="link"
-      href="./stranraer">Stranraer</a
+      href="./stranraer/">Stranraer</a
     >. Some of the sites are urban, some rural – and together they form the
-    community covid memorial for the region.
+    community Covid memorial for the region.
   </p>
   <p>
     The number of trees planted on each site was determined by the site itself,
@@ -57,23 +59,22 @@ const frontmatter = {
   <div class="cards__wrap">
     <ul class="flex flex-wrap justify-center list pa-0">
       <li class="grow card_wrap">
-        <a href="../visit/castle-douglas">
+        <a href="../visit/castle-douglas/">
           <Card
             title="Visit Castle Douglas"
             imgUrl={castledouglas}
             alt=""
             headerHeight="200px"
             imagePosition="center 17%"
-            alt="Katie Anderson, and ts Beall"
             wrapClasses="relative grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1 link  "
-            headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradent"
+            headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradient"
             headingClasses="f3 brand-yellow-lt ma-2"
           />
         </a>
       </li>
       <li class="grow card_wrap">
-        <a href="../visit/dumfries">
+        <a href="../visit/dumfries/">
           <Card
             title="Visit Dumfries"
             imgUrl={dumfries}
@@ -81,14 +82,14 @@ const frontmatter = {
             headerHeight="200px"
             imagePosition="center 17%"
             wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-            headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradent"
+            headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradient"
             headingClasses="f3 brand-yellow-lt ma-2"
           />
         </a>
       </li>
       <li class="grow card_wrap">
-        <a href="../visit/moffat">
+        <a href="../visit/moffat/">
           <Card
             title="Visit Moffat"
             imgUrl={moffat}
@@ -96,14 +97,14 @@ const frontmatter = {
             headerHeight="200px"
             imagePosition="center 17%"
             wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-            headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradent"
+            headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradient"
             headingClasses="f3 brand-yellow-lt ma-2"
           />
         </a>
       </li>
       <li class="grow card_wrap">
-        <a href="../visit/sanquhar">
+        <a href="../visit/sanquhar/">
           <Card
             title="Visit Sanquhar"
             imgUrl={sanquhar}
@@ -111,14 +112,14 @@ const frontmatter = {
             headerHeight="200px"
             imagePosition="center 0%"
             wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-            headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradent"
+            headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradient"
             headingClasses="f3 brand-yellow-lt ma-2"
           />
         </a>
       </li>
       <li class="grow card_wrap">
-        <a href="../visit/stranraer">
+        <a href="../visit/stranraer/">
           <Card
             title="Visit Stranraer"
             imgUrl={stranraer}
@@ -126,8 +127,8 @@ const frontmatter = {
             headerHeight="200px"
             imagePosition="center 0%"
             wrapClasses="grid ma-2 bg-surface-1 br2 overflow-hidden shadow-1"
-            headerClasses="relative flex-column flex justify-end bg-brand-teal-dk relative br-2"
-            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradent"
+            headerClasses="relative flex flex-column justify-end bg-brand-teal-dk br-2"
+            headingWrapClasses="absolute w-100 pl-1 pl-2-ns pl-3-l header-img-gradient"
             headingClasses="f3 brand-yellow-lt ma-2"
           />
         </a>

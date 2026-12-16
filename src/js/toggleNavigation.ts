@@ -5,10 +5,10 @@
  *
  *
  *
- * @TODO Update toggel strategy
+ * @TODO Update toggle strategy
  * Current solution is to use JS to toggle the 'tn-hidden' attribute, and then use event listeners to toggle the display property as this needs to happen after the transition has ended.
  * There should be way to set in CSS *[tn-hidden] { display: none; } and then use JS to toggle the attribute to 'tn-hidden' after the transition has ended.
- * We currently rely on event listeners for this rather then being declaritve about the order of operations, which makes it a bit magical. We may need a tn-opening tn-closing attributes to do this.
+ * We currently rely on event listeners for this rather then being declarative about the order of operations, which makes it a bit magical. We may need a tn-opening tn-closing attributes to do this.
  *
 */
 

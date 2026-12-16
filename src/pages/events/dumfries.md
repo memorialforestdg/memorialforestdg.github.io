@@ -1,8 +1,10 @@
 ---
 layout: ../../layouts/LocationEventsLayout.astro
 pageTitle: Dumfries
-bannerImage: '../images/banners/dumfres-events-banner.jpg'
-bannerAlt: 'The launching of the forest in Dumfries.'
+metaTitle: 'Dumfries planting and launch events'
+description: 'Photos of the tree planting and the June 2024 community gathering at The Crichton and NHS Mountainhall, Dumfries, with thanks to those who took part.'
+bannerImage: '../images/banners/dumfries-events-banner.jpg'
+bannerAlt: 'Newly planted trees in a meadow, with mature trees behind.'
 bannerHeight: 350
 flourishClasses: ['--holly', 'dropcap', '--dc-brand-purple-dk']
 
@@ -15,8 +17,10 @@ launchCollectionId: albums
 launchAlbumId: dumfries_gathering
 ---
 
-**Mollit cillum sint veniam enim labore amet.** Amet irure do enim irure. Elit exercitation consequat enim eiusmod Lorem. Tempor Lorem commodo do adipisicing non et in et ipsum reprehenderit.
+**The Dumfries gathering was held on Saturday 8 June 2024**, and was the first of the five. It began with tea and cake at Crichton Memorial Church.
 
-Irure officia do dolore cillum ea labore veniam quis ad sint ad non laborum. Duis ipsum velit tempor eiusmod duis. Do aliqua adipisicing do nostrud cillum cupidatat magna anim nisi ad velit excepteur labore.
+With thanks to Susi Briggs, The Crichton Trust, NHS Dumfries and Galloway, Dumfries Climate Kitchen, The People's Project, the Dumfries and Galloway Health Board Endowment Fund, TreeSurv, and the NHS staff and community members who took part.
 
-<a class="link" href='/visit/dumfries'><b>Visit: </b>the Dumfires site.</a>
+Read more: [the first trees being planted, in DNG24](https://dng24.co.uk/covid-memorial-forest-launched-at-crichton/).
+
+<a class="link" href='../../visit/dumfries/'><b>Visit: </b>the Dumfries site.</a>

@@ -29,7 +29,7 @@
   --header-nav-left-color: var(--brand-teal);
   --header-nav-right-color: var(--brand-orange);
   --header-img-bg-color: var(--brand-teal-dk);
-  --header-img-gradent: linear-gradient(
+  --header-img-gradient: linear-gradient(
       0deg,
       var(--brand-teal-dk) 0%,
       hsl(190deg 100% 50% / 0%) max(100%, 30px)

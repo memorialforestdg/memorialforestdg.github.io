@@ -1,5 +1,5 @@
 ---
-// Conditionally put canonical link in the head
+// Put the canonical link in the head. Both sites point to the canonical one.
 // Relies on PUBLIC_CANONICAL, PUBLIC_MIRROR as defined in .github/workflows/astro.yml for deploy.
 
 import { PUBLIC_CANONICAL, PUBLIC_MIRROR } from "astro:env/server";
@@ -12,7 +12,7 @@ const mirror = PUBLIC_MIRROR && PUBLIC_MIRROR + Astro.url.pathname;
   {
     import.meta.env?.SITE === PUBLIC_CANONICAL ? (
       <>
-        <link rel="alternate" href={mirror} />
+        <link rel="canonical" href={canonical} />
         <meta property="og:url" content={canonical} />
       </>
     ) : (

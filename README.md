@@ -39,7 +39,7 @@ npm ci
 ```
 
 Note that this only works when the `package-lock.json` is in place.
-If for what ever reason you have had to remove `package-lock.json`,
+If for whatever reason you have had to remove `package-lock.json`,
 use `npm install` instead.
 
 ### Remotes
@@ -54,16 +54,16 @@ origin  https://github.com/memorialforestdg/memorialforestdg.mirror (push)
 origin  https://github.com/memorialforestdg/memorialforestdg.github.io (push)
 ```
 
-If you do not see these values, then you will need set these remotes up manual.
+If you do not see these values, then you will need to set these remotes up manually.
 
 ### .env
 
-Once the project has been created locally, create a `.env` files to hold the following:
+Once the project has been created locally, create a `.env` file to hold the following:
 
 ```bash
 # ./.env
 # Default domain for local builds
-CURRENT_DOMAIN = 'https://memorialforest.co.uk'
+CURRENT_DOMAIN = 'https://memorialforestdg.co.uk'
 
 ## These are also set in .github/workflows/astro.yml
 PUBLIC_CANONICAL = 'https://memorialforestdg.github.io'
@@ -85,7 +85,7 @@ npm install
 All changes to this project should be tracked on the "RT" branch.
 
 ```bash
-git chagebranch RT
+git checkout RT
 ```
 
 To build the SASS files, run:
@@ -94,6 +94,13 @@ To build the SASS files, run:
 npm run build # build the css
 npm run dev   # watch for changes
 ```
+
+### Map Boundary
+
+`public/boundary.json` is the outline of Dumfries and Galloway drawn on the maps, from
+[OpenStreetMap relation 1877232](https://www.openstreetmap.org/relation/1877232)
+(© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)).
+It's saved here because OpenStreetMap's search service refuses requests made while the site is being built.
 
 ## Astro Commands
 
@@ -105,6 +112,7 @@ All commands are run from the root of the project from a terminal:
 | `npm run dev`             | Starts local dev server at `localhost:4321`      |
 | `npm run build`           | Build your production site to `./dist/`          |
 | `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run check`           | Check the built site for accessibility, links and errors |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
@@ -124,6 +132,53 @@ git pull # pulls from rememberingtogetherdg.github.io
 
 git push # pushes to both rememberingtogetherdg.github.io AND rememberingtogetherdg.mirror
 ```
+
+### Domains and the 2033 Redirect
+
+<https://memorialforestdg.github.io> is the site's permanent address. Use it for anything that needs to last, such as
+signs, QR codes, and listings on other sites.
+
+We also own three domains, all registered and managed in the same Cloudflare account:
+
+| Domain                        | Until 3 December 2033                 | Expires      |
+| ----------------------------- | ------------------------------------- | ------------ |
+| `memorialforestdg.co.uk`      | Shows the mirror site                 | 3 June 2034  |
+| `rememberingtogetherdg.co.uk` | Redirects to `memorialforestdg.co.uk` | 3 June 2034  |
+| `covidmemorialforest.co.uk`   | Redirects to `memorialforestdg.co.uk` | 30 July 2034 |
+
+On 3 December 2033, six months before the first domains expire, all three start redirecting to the same page on
+`memorialforestdg.github.io`. This is already set up and starts by itself. Each domain has a rule for it in Cloudflare,
+under Rules > Redirect Rules, with the start date written as a Unix timestamp (`2017180800`).
+
+- Keep the domains in Cloudflare, or the redirects will stop working.
+- Keep the mirror up to date until the redirect starts. After that it is no longer needed.
+- If the domains are renewed, the redirects keep working. If they are not, links to them will stop working,
+  and someone else could register the names.
+- Do NOT set a custom domain on the `memorialforestdg.github.io` repo, as GitHub would then redirect the permanent
+  address to that domain.
+
+### Site Checks
+
+Each deployment runs `npm run check` on the built site, and stops if it finds a problem. It checks every page for
+accessibility with [axe](https://github.com/dequelabs/axe-core), and for broken links and JavaScript errors.
+
+To run it on your own machine:
+
+```bash
+npx playwright install chromium # only needed the first time
+npm run build
+npm run check
+```
+
+Automated checks find only some accessibility problems. They can't tell if alt text describes the photo, for example.
+
+### Hidden Pages
+
+The style guide and stories sections are online but hidden from search engines and the sitemap.
+To make a section public, remove it from `src/js/hiddenPages.mjs`.
+
+Pages whose file name starts with an underscore aren't published at all, such as `src/pages/stories/_covid-interviews.md`.
+To publish one, remove the underscore.
 
 ### Multiple Artifacts Errors
 

@@ -9,6 +9,9 @@ on:
   push:
     branches: ["main"]
 
+  # Builds and checks pull requests, without deploying them
+  pull_request:
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -21,7 +24,7 @@ permissions:
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
   cancel-in-progress: false
 
 env:
@@ -57,7 +60,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: ${{ steps.detect-package-manager.outputs.manager }}
           cache-dependency-path: ${{ env.BUILD_PATH }}/${{ steps.detect-package-manager.outputs.lockfile }}
       - name: Setup Pages
@@ -71,17 +74,27 @@ jobs:
         env:
           PUBLIC_CANONICAL: 'https://memorialforestdg.github.io'
           PUBLIC_MIRROR: 'https://memorialforestdg.co.uk'
+          ORIGIN: ${{ steps.pages.outputs.origin }}
+        # GitHub gives the mirror's address as http, as Cloudflare handles its https
         run: |
           ${{ steps.detect-package-manager.outputs.runner }} astro build \
-            --site "${{ steps.pages.outputs.origin }}" \
+            --site "${ORIGIN/#http:/https:}" \
             --base "${{ steps.pages.outputs.base_path }}"
         working-directory: ${{ env.BUILD_PATH }}
+      - name: Install the browser for the site check
+        run: npx --no-install playwright install --with-deps chromium
+        working-directory: ${{ env.BUILD_PATH }}
+      - name: Check accessibility, links and errors
+        run: npm run check
+        working-directory: ${{ env.BUILD_PATH }}
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ env.BUILD_PATH }}/dist
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

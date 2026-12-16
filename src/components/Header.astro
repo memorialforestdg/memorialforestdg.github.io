@@ -12,11 +12,11 @@ interface Props {
   bannerImage?: ImageMetadata
   bannerHeight?: number
   bannerAlt?: string
-  maintenice?: boolean
+  maintenance?: boolean
 
 }
 
-const {title, bannerImage, bannerHeight = 576, bannerAlt, maintenice} = Astro.props
+const {title, bannerImage, bannerHeight = 576, bannerAlt, maintenance} = Astro.props
 ---
 
 <>
@@ -40,10 +40,10 @@ const {title, bannerImage, bannerHeight = 576, bannerAlt, maintenice} = Astro.pr
         <div class="header__right nt-4 flex">
           <SkipToContent classArray={['self-end mr-3 link brand-lt f3 di-underline-hover']} />
           {
-            !maintenice && (
+            !maintenance && (
               <a
                 class="nav__toggle di-underline-hover link items-center justify-center ma-0 pa-0 f3 brand-lt pointer bg-none"
-                href="/browse"
+                href="/browse/"
                 >Menu</a
               >
               <button
@@ -67,7 +67,7 @@ const {title, bannerImage, bannerHeight = 576, bannerAlt, maintenice} = Astro.pr
           bannerImage && (
             <Image
               src={bannerImage}
-              alt=` ${bannerAlt}`
+              alt={bannerAlt ?? ''}
               loading="eager"
               width={1024}
               height={bannerHeight}
@@ -126,7 +126,7 @@ const {title, bannerImage, bannerHeight = 576, bannerAlt, maintenice} = Astro.pr
     will-change: margin padding transition grid-template-rows;
 
     /*
-      perf distruction! with drop-shadow as the grid-template-rows margin and padding are aniated.
+      perf destruction! with drop-shadow as the grid-template-rows margin and padding are animated.
       filter: drop-shadow(0 5px 0 var(--brand-orange)) drop-shadow(2px 0 0 var(--brand-orange)) drop-shadow(-3px 0 0 var(--brand-teal));
     */
 
@@ -268,7 +268,7 @@ const {title, bannerImage, bannerHeight = 576, bannerAlt, maintenice} = Astro.pr
 
   .header__title {
     inset-block-end: -1px;
-    background: var(--header-img-gradent);
+    background: var(--header-img-gradient);
     min-block-size: 30%;
   }
 

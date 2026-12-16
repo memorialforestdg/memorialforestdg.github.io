@@ -38,7 +38,7 @@ In our tests, while not recommended, _not_ setting the `site` property in `astro
 
 In 4.10 Astro released [experimental type-safe environmental variables](https://docs.astro.build/en/reference/configuration-reference/#experimentalenv), which are helpful in this context. However, at the time of writing, these variables are _not_ available within our `astro.config.mjs` file. Not being able to access these values in our Astro config is problematic, as it prevents us from dynamically setting the `site` property based on the build context.
 
-To circumvent this, we are also using the [dotenv](https://www.npmjs.com/package/dotenv#dotenv-) npm package, which makes `.env` variables globaly available under the `process.env` object (though not in type-safe a context for our Astro config).
+To circumvent this, we are also using the [dotenv](https://www.npmjs.com/package/dotenv#dotenv-) npm package, which makes `.env` variables globally available under the `process.env` object (though not in type-safe a context for our Astro config).
 
 ### GitHub does not expose the current domain as a global variable
 
@@ -154,7 +154,7 @@ import {PUBLIC_CANONICAL} from 'astro:env/server'
  {
   import.meta.env?.SITE !== PUBLIC_CANONICAL && (
    <li class="ml-1">
-    <span class="dn di-m" aira-hidden> | </span>{' '}
+    <span class="dn di-m" aria-hidden> | </span>{' '}
     mirror:{' '}
     <a
      href={PUBLIC_CANONICAL}

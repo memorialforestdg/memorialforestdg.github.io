@@ -13,6 +13,8 @@ import {mapLocations} from '~js/mapLocationsExpanded'
 interface Props {
   frontmatter: {
     pageTitle: string
+    metaTitle?: string
+    description?: string
     bannerImage?: any
     bannerHeight?: number
     bannerAlt?: string
@@ -28,6 +30,8 @@ interface Props {
 
 const {
   pageTitle,
+  metaTitle,
+  description,
   bannerImage,
   bannerHeight = 350,
   bannerAlt,
@@ -63,6 +67,8 @@ const mapHeight = '350px'
 
 <BaseLayout
   pageTitle={pageTitle}
+  metaTitle={metaTitle}
+  description={description}
   bodyClasses="forest-location"
   bannerImage={BannerImageMetadata}
   bannerHeight={bannerHeight}
@@ -80,7 +86,7 @@ const mapHeight = '350px'
         zoom="17"
         controls="true"
         locations={locationsCopy}
-        geojson={`../../boundry.json`}
+        geojson={`../../boundary.json`}
         geostyle={{
           weight: 2,
           opacity: 1,
@@ -105,7 +111,7 @@ const mapHeight = '350px'
                 <Gallery
                   collectionId={plantingCollectionId}
                   albumId={plantingAlbumId}
-                  galleryWraperClasses={'nt-4'}
+                  galleryWrapperClasses={'nt-4'}
                   galleryUlClasses={
                     'pa-0 list flex flex-wrap gap-2 justify-center'
                   }
@@ -124,7 +130,7 @@ const mapHeight = '350px'
                 <Gallery
                   collectionId={launchCollectionId}
                   albumId={launchAlbumId}
-                  galleryWraperClasses={'nt-4'}
+                  galleryWrapperClasses={'nt-4'}
                   galleryUlClasses={
                     'pa-0 list flex flex-wrap gap-2 justify-center'
                   }

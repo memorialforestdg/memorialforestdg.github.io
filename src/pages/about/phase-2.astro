@@ -6,25 +6,19 @@ import Gallery from '~components/Gallery.astro'
 import BannerImage from '../../images/RememberingTogetherWBF22LowRes74_ImageColinTennant.jpg'
 const pageTitle = 'Phase 2: Co-creating The Dispersed Memorial Forest'
 const bannerAlt =
-  'Remembering Together Phase 1 Workshop, image by Colin Tennant'
+  'The Remembering Together stall, with the Tree of Remembrance covered in ribbons and people sitting under a pink canopy. Image by Colin Tennant.'
 const flourishClasses = ['--apple', 'dropcap', '--dc-purpureus-600']
 const collectionId = 'albums'
 const albumId = 'phase_2'
 
-// inset gallery
-import img4 from '../../images/3-RememberingTogetherDG_A-Nurses-Wish_Postcard_imagetsBeall.jpg'
-import img1 from '../../images/4-rememberingtogetherdg_whatdoyouwanttoremember_imagetsbeall_unexpected_garden.jpg'
-import img2 from '../../images/RememberingTogetherDG_Stranraer_10-09-2022_imagetsBeall_09.jpg'
-import img3 from '../../images/RememberingTogetherWBF22LowRes57__ImageColinTennant.jpg'
-
-import img6 from '../../images/2-RememberingTogetherDG_Stranraer_Leanne-and-May_10092022_imageGregor.jpg'
-import img5 from '../../images/RememberingTogetherDG_TreePlanting_STRANRAER_72dpi-106.jpg'
-import img7 from '../../images/RememberingTogetherDG_TreePlanting_STRANRAER_72dpi-3.jpg'
-import img8 from '../../images/planting-dumfries.jpg'
+import {insetImages} from '~js/insetImages'
 ---
 
 <BaseLayout
   pageTitle={pageTitle}
+ 
+  description="How the five Memorial Forest sites were chosen and planted, and the community gatherings held to open them in June 2024."
+ 
   bannerImage={BannerImage}
   bannerAlt={bannerAlt}
 >
@@ -37,19 +31,19 @@ import img8 from '../../images/planting-dumfries.jpg'
             <p>
               <b
                 >The proposal <i>The Dispersed Memorial Forest</i> was co-created</b
-              >with communities across the region in <a
-                href="../../about/phase-1">Phase 1</a
+              > with communities across the region in <a
+                href="../../about/phase-1/">Phase 1</a
               > of the <i>Remembering Together D&G project</i>, June-December
               2022. As the Covid Memorial for D&G, it included the creation of a <i
                 >Dispersed Memorial Forest</i
               >, hosting community events to allow opportunities for shared
-              reflection, and the creation of an Community Archive which
+              reflection, and the creation of a Community Archive which
               recorded stories of loss and resilience from people across the
               region.
             </p>
             <h2>Planting Trees</h2>
             <p>
-              Phase 2 began in July 2023, and <a href="../../about/the-artists"
+              Phase 2 began in July 2023, and <a href="../../about/the-artists/"
                 >Artists t s Beall and Katie Anderson</a
               > were recommissioned to co-design and deliver the memorial project.
               The artists hosted further conversations and workshops across D&G,
@@ -57,13 +51,18 @@ import img8 from '../../images/planting-dumfries.jpg'
               designed to share information about the memorial project, and to help
               decide the locations for the Memorial Forest. Five sites were identified
               in Dumfries, Castle Douglas, Moffat, Sanquhar, and Stranraer, as the
-              artists were keen to ensure that the forest was spread across (or ‘dispersed’)
+              artists were keen to ensure that the forest was spread (or ‘dispersed’)
               across D&G, so that people across the entire region would be able to
               visit the memorial.
             </p>
             <Gallery
-              images={[img5, img6, img7, img8]}
-              galleryWraperClasses={'m3 pa-2 bt bb b--desert-300'}
+              images={[
+                insetImages.plantingStranraer,
+                insetImages.postcardTable,
+                insetImages.questionCards,
+                insetImages.plantingDumfries
+              ]}
+              galleryWrapperClasses={'m3 pa-2 bt bb b--desert-300'}
               targetCellHeight={180}
               cellFormat={'square'}
               galleryUlClasses={'pa-0 list flex flex-wrap gap-2 justify-center'}
@@ -88,7 +87,7 @@ import img8 from '../../images/planting-dumfries.jpg'
 
             <p>
               <b>Learn more about</b>
-              <a href="../../about/planting-the-forest">Planting the Forest</a>.
+              <a href="../../about/planting-the-forest/">Planting the Forest</a>.
             </p>
 
             <h2>Community Gathering Events</h2>
@@ -102,8 +101,13 @@ import img8 from '../../images/planting-dumfries.jpg'
               support activities.
             </p>
             <Gallery
-              images={[img1, img2, img3, img4]}
-              galleryWraperClasses={'m3 pa-2 bt bb b--desert-300'}
+              images={[
+                insetImages.unexpectedGarden,
+                insetImages.tyingRibbon,
+                insetImages.writingRibbon,
+                insetImages.nursesWish
+              ]}
+              galleryWrapperClasses={'m3 pa-2 bt bb b--desert-300'}
               targetCellHeight={180}
               cellFormat={'square'}
               galleryUlClasses={'pa-0 list flex flex-wrap gap-2 justify-center'}
@@ -123,15 +127,15 @@ import img8 from '../../images/planting-dumfries.jpg'
 
             <p>
               <b>Learn more about the project:</b>
-              <a href="../../about/phase-1">Phase 1</a>.
+              <a href="../../about/phase-1/">Phase 1</a>.
             </p>
             <div class="aspect-ratio--16x9 pt-2 pb-2">
               <iframe
-                title="vimeo-player"
+                title="Video: Community Gatherings"
                 src="https://player.vimeo.com/video/1054191704?h=22d720a2bc"
-                width="100%"
+                width="640"
                 height="360"
-                frameborder="0"
+                class="w-100"
                 allowfullscreen></iframe>
             </div>
             <hr />
@@ -142,7 +146,7 @@ import img8 from '../../images/planting-dumfries.jpg'
                 <Gallery
                   collectionId={collectionId}
                   albumId={albumId}
-                  galleryWraperClasses={'nt-4'}
+                  galleryWrapperClasses={'nt-4'}
                   galleryUlClasses={
                     'pa-0 list flex flex-wrap gap-2 justify-center'
                   }

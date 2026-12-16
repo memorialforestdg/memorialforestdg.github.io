@@ -3,10 +3,17 @@ import { fileURLToPath } from 'url'
 import path from 'path'
 
 /**
- * NOTE: there is some unevenness in exfitools/Adobe Bridge, and how they handle some tags on video files.
- * For example .mp4 files don't have a Keywords tag, and instead exfitools/Adobe Bridge will write to the 'Subject' tag instead.
+ * NOTE: there is some unevenness in ExifTool/Adobe Bridge, and how they handle some tags on video files.
+ * For example .mp4 files don't have a Keywords tag, and instead ExifTool/Adobe Bridge will write to the 'Subject' tag instead.
  * We could normalize this in our script (ie massage json output) however the behavior appears consistent
- * between exfitools and Bridge for all file types, regardless of support for the "keyword" tag.
+ * between ExifTool and Bridge for all file types, regardless of support for the "keyword" tag.
+ *
+ * See the table of Adobe Bridge fields in the exif-extract README for which tags work with which file types:
+ * https://github.com/bnjmnrsh/exif-extract#exif-keys-populated-by-adobe-bridge
+ *
+ * Tags that a file doesn't have are left out of the output. To use a fallback value instead, pass an object,
+ * e.g. { Credit: 'Remembering Together' }. Don't use placeholder text: the gallery uses AltTextAccessibility and
+ * Description as the alt text for images.
  */
 
 // Get the directory path of the current module
@@ -27,62 +34,60 @@ const validExtensions = ['.jpg', '.jpeg', '.png', '.gif']
 
 // The EXIF fields to extract from media files
 const tagOptions = [
-  { Creator: { val: 'FALLBACK TEST', write: true } },
-  { AuthorsPosition: { val: 'FALLBACK TEST', write: true } },
+  'Creator',
+  'AuthorsPosition',
 
   'CreatorContactInfo',
-  { CreatorAddress: { val: 'FALLBACK TEST', write: true } },
-  { CreatorCity: { val: 'FALLBACK TEST', write: true } },
-  { CreatorRegion: { val: 'FALLBACK TEST', write: true } },
-  { CreatorPostalCode: { val: 'FALLBACK TEST', write: true } },
-  { CreatorCountry: { val: 'FALLBACK TEST', write: true } },
-  { CreatorWorkTelephone: { val: 'FALLBACK TEST', write: true } },
-  { CreatorWorkEmail: { val: 'FALLBACK TEST', write: true } },
-  { CreatorWorkURL: { val: 'FALLBACK TEST', write: true } },
-  'xmp:CreatorCity',
-  { Headline: { val: 'FALLBACK TEST', write: true } },
-  { Description: { val: 'FALLBACK TEST', write: true } },
-  { AltTextAccessibility: { val: 'FALLBACK TEST', write: true } },
-  { ExtDescrAccessibility: { val: 'FALLBACK TEST', write: true } },
-  { Keywords: { val: 'FALLBACK TEST', write: true } },
-  { Subject: { val: 'FALLBACK TEST', write: true } }, // A portable fallback' for the 'Keywords' tag on some file types
-  { SubjectCode: { val: 'FALLBACK TEST', write: true } },
-  { CaptionWriter: { val: 'FALLBACK TEST', write: true } },
-  { DateCreated: { val: 'FALLBACK TEST', write: true } },
-  { IntellectualGenre: { val: 'FALLBACK TEST', write: true } },
-  { Scene: { val: 'FALLBACK TEST', write: true } },
-  { City: { val: 'FALLBACK TEST', write: true } },
-  { State: { val: 'FALLBACK TEST', write: true } },
-  { Country: { val: 'FALLBACK TEST', write: true } },
-  { CountryCode: { val: 'FALLBACK TEST', write: true } },
-  { Title: { val: 'FALLBACK TEST', write: true } },
-  { TransmissionReference: { val: 'FALLBACK TEST', write: true } },
-  { Instructions: { val: 'FALLBACK TEST', write: true } },
-  { Credit: { val: 'FALLBACK TEST', write: true } },
-  { Source: { val: 'FALLBACK TEST', write: true } },
-  { CopyrightNotice: { val: 'FALLBACK TEST', write: true } },
-  { CopyrightFlag: { val: null, write: true } }, // Adobe Bridge "Copyright Status"
-  { CopyrightStatus: { val: null, write: true } }, // exfitools "Copyright Status"
-  { UsageTerms: { val: 'FALLBACK TEST', write: true } }, // Adobe Bridge "Copyright Status"
-    'FileName',
-    'SourceFile',
-    'Directory',
-    'FileType',
-    'FileTypeExtension',
-    'FileSize',
-    'TrackDuration',
-    'Duration',
-    'CreateDate',
-    'ImageWidth',
-    'ImageHeight',
-    'ImageSize',
-    'Megapixels',
-    'ShutterSpeed',
-    'ApertureValue',
-    'ISO',
-    'FocalLength',
-    'FocalLengthIn35mmFormat',
-    'FocalLength35efl'
+  'CreatorAddress',
+  'CreatorCity',
+  'CreatorRegion',
+  'CreatorPostalCode',
+  'CreatorCountry',
+  'CreatorWorkTelephone',
+  'CreatorWorkEmail',
+  'CreatorWorkURL',
+  'Headline',
+  'Description',
+  'AltTextAccessibility',
+  'ExtDescrAccessibility',
+  'Keywords',
+  'Subject', // A portable fallback for the 'Keywords' tag on some file types
+  'SubjectCode',
+  'CaptionWriter',
+  'DateCreated',
+  'IntellectualGenre',
+  'Scene',
+  'City',
+  'State',
+  'Country',
+  'CountryCode',
+  'Title',
+  'TransmissionReference',
+  'Instructions',
+  'Credit',
+  'Source',
+  'Rights', // Adobe Bridge "Copyright Notice". CopyrightNotice is only on JPEGs
+  'Marked', // Adobe Bridge "Copyright Status": true is Copyrighted. CopyrightFlag isn't reliable on MP3s
+  'UsageTerms', // Adobe Bridge "Rights Usage Terms"
+  'FileName',
+  'SourceFile',
+  'Directory',
+  'FileType',
+  'FileTypeExtension',
+  'FileSize',
+  'TrackDuration',
+  'Duration',
+  'CreateDate',
+  'ImageWidth',
+  'ImageHeight',
+  'ImageSize',
+  'Megapixels',
+  'ShutterSpeed',
+  'ApertureValue',
+  'ISO',
+  'FocalLength',
+  'FocalLengthIn35mmFormat',
+  'FocalLength35efl'
 ]
 
 // Call extractToJson with options
@@ -91,9 +96,13 @@ extractMetadataToJsonFile({
   outputPath,
   srcDir,
   tagOptions,
-  validExtensions
+  validExtensions,
+  cache: true // Only read new and changed files
 })
-  .then(console.log('extractToJson did not encounter errors.'))
+  .then((results) => {
+    console.log(`Extracted metadata from ${results.length} files.`)
+  })
   .catch((error) => {
     console.error('Error:', error)
+    process.exitCode = 1
   })

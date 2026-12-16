@@ -575,7 +575,7 @@ const combinedAttrs = {
               );
             });
           },
-          { once: true }, // Only run listner once
+          { once: true }, // Only run listener once
         );
       }
     }
@@ -733,8 +733,8 @@ const combinedAttrs = {
       if (this.audio.muted) {
         this.audio.muted = false;
         this.muteButton!.setAttribute("aria-pressed", "false");
-        this.muteButton!.setAttribute("aria-label", "Mute tack audio");
-        this.muteButton!.setAttribute("title", "Mute tack audio");
+        this.muteButton!.setAttribute("aria-label", "Mute track audio");
+        this.muteButton!.setAttribute("title", "Mute track audio");
         this.volumeMuteIcon.style.display = "none";
         this.volumeOnIcon.style.display = "block";
         this.dispatchCustomEvent("audiounmuted");
@@ -1173,7 +1173,7 @@ const combinedAttrs = {
     height: 100%;
     margin: 0;
     padding: 0;
-    color: var(--icnColor, var(--txtColor, currnetColor));
+    color: var(--icnColor, var(--txtColor, currentColor));
   }
 
   .track-container {
@@ -1494,7 +1494,7 @@ const combinedAttrs = {
   .volume-container:focus-within .volume-btn .icn,
   .volume-container .volume-btn[aria-pressed="true"] .icn,
   .volume-container .volume-container:hover .volume-btn .icn {
-    color: var(--icnColor, var(--txtColor, currnetColor));
+    color: var(--icnColor, var(--txtColor, currentColor));
     background: var(--accentColor, hsl(244deg 80% 63%));
   }
 
