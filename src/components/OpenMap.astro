@@ -196,6 +196,8 @@ const {
         L.marker([lat, lon], { icon: loadIcon }).addTo(map);
       }
 
+      let openMarker;
+
       // load the locations if they exist
       if (locations) {
         JSON.parse(locations).forEach((location) => {
@@ -208,14 +210,8 @@ const {
           });
           location?.content &&
             marker.bindPopup(location.content, location?.popup);
-          // This is causing all sorts of weird behaviour, with no popups showing where there should
-          // and on the visit page, the last one is the one that pops up?
-          // if (location.open) {
-          //   console.log('open!')
-          //   marker.addTo(map).openPopup()
-          // } else {
           marker.addTo(map);
-          // }
+          if (location.open) openMarker = marker;
         });
       }
       // Draw the map
@@ -227,6 +223,19 @@ const {
         map.panBy(JSON.parse(mapOptions?.offset), {
           animate: false,
         });
+
+      // Leaflet can't open a popup until the map has a view
+      if (openMarker) {
+        const center = map.getCenter();
+        openMarker.openPopup();
+        // Long popups would hide the map, so leave those for visitors to open
+        const popupHeight =
+          openMarker.getPopup()?.getElement()?.offsetHeight ?? 0;
+        if (popupHeight > map.getSize().y * 0.6) {
+          openMarker.closePopup();
+          map.setView(center, map.getZoom(), { animate: false });
+        }
+      }
     }
   }
 
