@@ -6,6 +6,7 @@ import 'dotenv/config'
 import icon from 'astro-icon'
 import purgecss from 'astro-purgecss'
 import relativeLinks from 'astro-relative-links'
+import absolute404 from './src/integrations/absolute404'
 import purgeOpts from './purgecss.config.mjs'
 import sitemap from '@astrojs/sitemap'
 // import webmanifest from './src/js/webmanifest'
@@ -49,6 +50,7 @@ export default defineConfig({
   integrations: [
     icon(),
     relativeLinks(),
+    absolute404(), // must follow relativeLinks()
     sitemap({
       filter: (page) => !isHiddenPage(new URL(page).pathname)
     }),
