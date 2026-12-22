@@ -121,6 +121,13 @@ if (imgUrl) {
   }
 
 
+  /* The card clips its contents, so show keyboard focus around the whole card */
+  a:focus-visible > .card,
+  .card:has(a:focus-visible) {
+    outline: 3px solid var(--brand-cyan-dk, currentcolor);
+    outline-offset: 3px;
+  }
+
   .card__content,
   .card__footer {
     box-sizing: border-box; /* Include padding and border in element's total width */
