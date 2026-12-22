@@ -96,7 +96,7 @@ For local development we need to manually create a `.env` file with the followin
 ```
 # ./.env
 # Default domain for local builds
-CURRENT_DOMAIN = 'https://memorialforest.co.uk'
+CURRENT_DOMAIN = 'https://memorialforestdg.co.uk'
 
 ## These are also set in .github/workflows/astro.yml
 PUBLIC_CANONICAL = 'https://memorialforestdg.github.io'
