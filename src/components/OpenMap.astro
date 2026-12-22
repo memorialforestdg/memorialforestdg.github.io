@@ -64,6 +64,7 @@ export interface GeoStyle {
 
 interface Props {
   id?: string;
+  label?: string; // the name of the map, read out by screen readers
   style?: string;
   classes?: string;
   width?: string;
@@ -84,6 +85,7 @@ interface Props {
 
 const {
   id = "map",
+  label = "Map of the Dispersed Memorial Forest sites",
   style = "border  : 1px solid var(--brand-surface-1);",
   classes = "",
   width = "100%",
@@ -106,6 +108,8 @@ const {
 <>
   <open-map
     id={id}
+    role="region"
+    aria-label={label}
     style={style}
     class=`open-map ${classes}`
     data-lat={lat}
