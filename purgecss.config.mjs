@@ -7,6 +7,7 @@ export default {
         standard: [
           /leaflet/, // Match all classes containing 'leaflet'
           /marker/,  // Match all classes containing 'marker'
+          /pswp/, // PhotoSwipe adds its elements in the browser, e.g. the loading spinner
           // https://github.com/FullHuman/purgecss/issues/1153
           /:hover/,
           // https://github.com/FullHuman/purgecss/issues/978
@@ -17,7 +18,7 @@ export default {
           // https://github.com/FullHuman/purgecss/issues/1215
           /:has/,
         ],
-        deep: [/leaflet/, /marker/], // Ensure nested selectors are also matched
+        deep: [/leaflet/, /marker/, /pswp/], // Ensure nested selectors are also matched
         greedy: [/*astro*/], // for astro transitions
       },
       content: [
