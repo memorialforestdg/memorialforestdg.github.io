@@ -16,6 +16,7 @@ import {
   // extrapolateImageDims,
   getAlbumImages,
 } from "../js/imageToolkit.js";
+import { getPhotoDescription } from "../js/photoDescriptions";
 
 type ImageExifMetadata = z.infer<typeof imageExifMetadata>;
 
@@ -158,6 +159,7 @@ const targetCellWidthPx =
                   formats={["avif", "webp"]}
                   alt={
                     alt ||
+                    getPhotoDescription(image) ||
                     metadata?.AltTextAccessibility ||
                     metadata?.Description ||
                     collection?.data?.description ||
