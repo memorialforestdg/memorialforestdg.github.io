@@ -49,11 +49,12 @@ const locationIndex = mapLocations.findIndex(
   (location: Location) => location.id === sluggo(pageTitle)
 )
 
-// create an immutable copy of mapLocations
-const locationsCopy = [...mapLocations]
-
-// Set the popup to open
-locationsCopy[locationIndex].open = true
+// Open the popup for this page's location. mapLocations is shared by every page
+// in the build, so copy each location rather than changing the original.
+const locationsCopy = mapLocations.map((location, index) => ({
+  ...location,
+  open: index === locationIndex
+}))
 
 // https://markjames.dev/blog/dynamically-importing-images-astro
 const images = import.meta.glob<{default: ImageMetadata}>(
@@ -96,7 +97,7 @@ const mapHeight = '350px'
       />
     </div>
     <div class="location container">
-      <div class="stack pl-5-ns pr-5-ns pt-4-ns">
+      <div class="stack pl-5-l pr-5-l pt-4-ns">
         <Breadcrumbs />
         <div class="markdown-content">
           <Flourish classes={flourishClasses}>
