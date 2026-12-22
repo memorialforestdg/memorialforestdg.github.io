@@ -245,5 +245,10 @@ const targetCellWidthPx =
     showHideAnimationType: "zoom",
     zoom: false,
   });
+  // PhotoSwipe opens a dialog, but doesn't name it for screen readers
+  lightbox.on("afterInit", () => {
+    lightbox.pswp?.element?.setAttribute("aria-label", "Photo gallery");
+    lightbox.pswp?.element?.setAttribute("aria-modal", "true");
+  });
   lightbox.init();
 </script>
