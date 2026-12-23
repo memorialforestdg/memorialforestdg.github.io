@@ -223,6 +223,25 @@ const targetCellWidthPx =
     display: none;
   }
 
+  /* The arrows sit over the photo on phones, so need a background to stand out. Same width as in paddingFn */
+  @media (max-width: 599px) {
+    .pswp .pswp__button--arrow {
+      inline-size: 44px;
+      block-size: 60px;
+      margin-block-start: -30px;
+      background-color: var(--brand-lt, #fff);
+      opacity: 0.85;
+    }
+
+    .pswp .pswp__button--arrow .pswp__icn {
+      inset-block-start: 50%;
+      inset-inline: 50% auto;
+      inline-size: 30px;
+      block-size: 30px;
+      margin: -15px 0 0 -15px;
+    }
+  }
+
   .pswp__caption {
     position: absolute;
     inset-inline: 0;
@@ -265,11 +284,13 @@ const targetCellWidthPx =
     paddingFn: ({ x }, { element }) => {
       const length = element?.dataset.caption?.length ?? 0;
       const lines = Math.ceil((length * 9) / Math.min(440, x - 64));
+      // On phones the photo fills the width: the arrows sit over it, and the close button above it
+      const isPhone = x < 600;
       return {
         bottom: length ? 50 + lines * 23 : 30,
-        left: 80,
-        right: 80,
-        top: 30,
+        left: isPhone ? 0 : 80,
+        right: isPhone ? 0 : 80,
+        top: isPhone ? 70 : 30,
       };
     },
     preloadFirstSlide: true,
