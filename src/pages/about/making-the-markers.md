@@ -8,7 +8,10 @@ flourishClasses: ['--alder', 'dropcap', '--dc-cerise-800']
 
 # Gallery info
 collectionId: albums
+firstAlbumId: marker_sketches
+firstAlbumHeading: "Early sketches:"
 albumId: markers_fabrication
+albumHeading: "Making the markers:"
 ---
 
 Following a series of conversational workshops and sharing sessions working with interested groups and individuals where we used a series of creative prompts to discuss ideas including material, form and function of the markers, we then worked up a series of proposals that were shared and developed with each of the five site partners.
