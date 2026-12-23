@@ -261,13 +261,17 @@ const targetCellWidthPx =
     children: "a",
     closeSVG: closeSVGString,
     gallery: ".gallery",
-    // Leaves room under the photo for its caption. Captions wrap onto more lines on narrow screens
-    paddingFn: ({ x }, { element }) => ({
-      bottom: element?.dataset.caption ? (x < 600 ? 130 : 90) : 30,
-      left: 80,
-      right: 80,
-      top: 30,
-    }),
+    // Leaves room under the photo for its caption, from a rough count of the lines it needs
+    paddingFn: ({ x }, { element }) => {
+      const length = element?.dataset.caption?.length ?? 0;
+      const lines = Math.ceil((length * 9) / Math.min(440, x - 64));
+      return {
+        bottom: length ? 50 + lines * 23 : 30,
+        left: 80,
+        right: 80,
+        top: 30,
+      };
+    },
     preloadFirstSlide: true,
     pswpModule: () => import("photoswipe"),
     returnFocus: true,

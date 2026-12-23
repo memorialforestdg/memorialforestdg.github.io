@@ -33,6 +33,7 @@
   },
   {
     "alt": "The top of a red sandstone marker, with a round bronze plaque reading ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The memorial’s bronze plaque on a red sandstone marker",
     "photos": [
       "dumfries_visit/01_remembering_together_dumfries_celebration_72dpi-5.jpg",
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-5.jpg"
@@ -47,6 +48,7 @@
   },
   {
     "alt": "A red sandstone marker inscribed by hand: ‘Remember the kindness of neighbours who went the extra mile to help others’.",
+    "caption": "‘Remember the kindness of neighbours who went the extra mile to help others’",
     "photos": [
       "dumfries_visit/03_remembering_together_dumfries_celebration_72dpi-56.jpg"
     ]
@@ -67,12 +69,14 @@
   },
   {
     "alt": "A red sandstone marker with a bronze plaque on the lawn below the white Mountainhall Treatment Centre, with young trees planted behind.",
+    "caption": "The red sandstone marker at Mountainhall Treatment Centre",
     "photos": [
       "dumfries_visit/06_rememberingtogether_mountainhalloccupationalhealth-imagekainsta.jpg"
     ]
   },
   {
     "alt": "A person leans close to read a red sandstone marker, inscribed: ‘I want to remember the stillness, the quiet, the calm, & the time & space to think & see. I lost my mother to Covid. I want to remember her…’",
+    "caption": "‘I want to remember the stillness, the quiet, the calm, & the time & space to think & see. I lost my mother to Covid. I want to remember her…’",
     "photos": [
       "dumfries_visit/07_remembering_together_dumfries_celebration_72dpi-79.jpg",
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-79.jpg"
@@ -86,6 +90,7 @@
   },
   {
     "alt": "The foot of a red sandstone marker among daisies, inscribed: ‘I wish I could let go of being in survival mode. One day I will look back and see all I achieved!’",
+    "caption": "‘I wish I could let go of being in survival mode. One day I will look back and see all I achieved!’",
     "photos": [
       "dumfries_visit/09_remembering_together_dumfries_celebration_72dpi-43.jpg",
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-43.jpg"
@@ -121,6 +126,7 @@
   },
   {
     "alt": "People walk to the memorial along a path beneath a large tree, carrying bright remembrance ribbons on canes.",
+    "caption": "Carrying remembrance ribbons to the memorial",
     "photos": [
       "moffat_visit/2_remembering_together_celebration_moffat_72dpi-15.jpg"
     ]
@@ -140,6 +146,7 @@
   },
   {
     "alt": "A circle of paving stones inlaid with bronze, ringed by bright remembrance ribbons, with young memorial trees all around.",
+    "caption": "The memorial circle, inlaid with bronze and ringed by remembrance ribbons",
     "photos": [
       "moffat_visit/5_remembering_together_celebration_moffat_72dpi-149.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-149.jpg"
@@ -147,6 +154,7 @@
   },
   {
     "alt": "Paving in the memorial circle inscribed by hand, ‘Forest walks’, beside bronze lettering that includes ‘A community Covid’.",
+    "caption": "‘Forest walks’, inscribed in the memorial circle",
     "photos": [
       "moffat_visit/6_remembering_together_celebration_moffat_72dpi-120.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-120.jpg"
@@ -154,6 +162,7 @@
   },
   {
     "alt": "Paving in the memorial circle inscribed by hand: ‘I want to forget not being to go any where and not being able to go and see family’.",
+    "caption": "‘I want to forget not being to go any where and not being able to go and see family’",
     "photos": [
       "moffat_visit/7_remembering_together_celebration_moffat_72dpi-122.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-122.jpg"
@@ -161,6 +170,7 @@
   },
   {
     "alt": "Paving in the memorial circle inscribed by hand, ‘Lots of sadness’, below bronze lettering reading ‘Dumfries & Galloway’.",
+    "caption": "‘Lots of sadness’, inscribed in the memorial circle",
     "photos": [
       "moffat_visit/8_remembering_together_celebration_moffat_72dpi-127.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-127.jpg"
@@ -186,18 +196,21 @@
   },
   {
     "alt": "The oak bench, carved with the words ‘Remembering Together’, beside a half circle of sandstone paving inlaid with bronze lettering.",
+    "caption": "The oak bench, carved with ‘Remembering Together’, and sandstone paving inlaid with bronze lettering",
     "photos": [
       "sanquhar_visit/05_covidmemorialforestdg_sanquhar_bellcrescentpark-imagetsbeall_4.jpg"
     ]
   },
   {
     "alt": "A round bronze plaque set into sandstone paving reads ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The memorial’s bronze plaque, set into sandstone paving",
     "photos": [
       "sanquhar_visit/06_remembering_together_sanquhar_celebration_72dpi-4.jpg"
     ]
   },
   {
     "alt": "Close view of handwritten lettering cast in bronze and set into sandstone paving, with the word ‘Loneliness’.",
+    "caption": "‘Loneliness’, in handwriting cast in bronze",
     "photos": [
       "sanquhar_visit/07_remembering_together_sanquhar_celebration_72dpi-5.jpg",
       "sanquhar_gathering/remembering_together_sanquhar_celebration_72dpi-5.jpg"
@@ -205,6 +218,7 @@
   },
   {
     "alt": "Close view of handwritten lettering cast in bronze and set into sandstone paving, with the word ‘Recovering’.",
+    "caption": "‘Recovering’, in handwriting cast in bronze",
     "photos": [
       "sanquhar_visit/08_remembering_together_sanquhar_celebration_72dpi-10.jpg",
       "sanquhar_gathering/remembering_together_sanquhar_celebration_72dpi-10.jpg"
@@ -243,6 +257,7 @@
   },
   {
     "alt": "Two ambulance staff in green uniform look at the tall red sandstone marker, with bunting and ribbons along the fence.",
+    "caption": "Ambulance staff visit the red sandstone marker",
     "photos": [
       "stranraer_visit/02_remembering_together_celebration_stranraer_72dpi-129.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-129.jpg",
@@ -251,6 +266,7 @@
   },
   {
     "alt": "The tall red sandstone marker, inscribed with handwritten messages, stands on a half circle of paving inlaid with bronze lettering.",
+    "caption": "The red sandstone marker, inscribed with handwritten messages",
     "photos": [
       "stranraer_visit/03_remembering_together_celebration_stranraer_72dpi-121.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-121.jpg"
@@ -265,12 +281,14 @@
   },
   {
     "alt": "A round bronze plaque set into paving with a grey stone edge reads ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The memorial’s bronze plaque, set into the paving",
     "photos": [
       "stranraer_visit/05_remembering_together_celebration_stranraer_72dpi-5.jpg"
     ]
   },
   {
     "alt": "The red sandstone marker inscribed by hand: ‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones’.",
+    "caption": "‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones’",
     "photos": [
       "stranraer_visit/06_remembering_together_celebration_stranraer_72dpi-1.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-1.jpg"
@@ -278,6 +296,7 @@
   },
   {
     "alt": "A curve of handwritten lettering, cast in bronze and set into the paving, reads ‘Lockdown Loneliness & Recovering Together’.",
+    "caption": "‘Lockdown Loneliness & Recovering Together’, in handwriting cast in bronze",
     "photos": [
       "stranraer_visit/07_remembering_together_celebration_stranraer_72dpi-8.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-8.jpg"
@@ -285,6 +304,7 @@
   },
   {
     "alt": "Close view of the red sandstone marker, inscribed by hand: ‘Remembering how families came together’.",
+    "caption": "‘Remembering how families came together’",
     "photos": [
       "stranraer_visit/08_remembering_together_celebration_stranraer_72dpi-3.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-3.jpg"
@@ -401,12 +421,14 @@
   },
   {
     "alt": "Handwritten memories of the pandemic hang from bulldog clips under a green gazebo, one reading: ‘To help neighbours & friends. New friendships were made’.",
+    "caption": "‘To help neighbours & friends. New friendships were made’: one of the handwritten memories of the pandemic",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-130.jpg"
     ]
   },
   {
     "alt": "Someone writes on a small card at a table with coloured pens and a handwritten prompt about what to remember.",
+    "caption": "Writing a card in answer to a prompt about what to remember",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-134.jpg"
     ]
@@ -419,6 +441,7 @@
   },
   {
     "alt": "A person reads aloud into a microphone beneath a line of handwritten memories, as another listens.",
+    "caption": "Reading aloud beneath a line of handwritten memories",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-28.jpg",
       "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-28.jpg"
@@ -432,6 +455,7 @@
   },
   {
     "alt": "Rows of wooden stakes mark where trees will grow in a wide meadow, below dark pines and snow-dusted hills under heavy cloud.",
+    "caption": "Wooden stakes mark where the trees will grow",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-34.jpg"
     ]
@@ -459,12 +483,14 @@
   },
   {
     "alt": "A tree planting demonstration: a person holds up a sapling by its stem as volunteers watch.",
+    "caption": "A tree planting demonstration",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-43.jpg"
     ]
   },
   {
     "alt": "A tree planting demonstration: a person holds a sapling in one hand and a tree guard in the other as volunteers look on.",
+    "caption": "A tree planting demonstration, with a sapling and its guard",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-44.jpg"
     ]
@@ -558,6 +584,7 @@
   },
   {
     "alt": "Bright postcards printed with leaves hang from wooden pegs, asking: ‘About the pandemic, what do you want to remember?’",
+    "caption": "‘About the pandemic, what do you want to remember?’ Postcards at the planting",
     "photos": [
       "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-91.jpg"
     ]
