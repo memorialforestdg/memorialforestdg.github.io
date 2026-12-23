@@ -2332,8 +2332,8 @@
     ]
   },
   {
-    "alt": "A red sandstone marker inscribed by hand: ‘…miss you but I remember your sense of humour’, with remembrance ribbons behind.",
-    "caption": "‘…miss you but I remember your sense of humour’",
+    "alt": "A red sandstone marker inscribed by hand: ‘We miss you but I remember your sense of humour’, with remembrance ribbons behind.",
+    "caption": "‘We miss you but I remember your sense of humour’",
     "photos": [
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-3.jpg"
     ]
@@ -2455,7 +2455,7 @@
     ]
   },
   {
-    "alt": "A red sandstone marker inscribed on two sides. The sunlit side reads ‘Empty roads. Green spaces. Walking. Space to think…’, and the side in shadow remembers hospital patients who faced illness and death without their friends, family and loved ones.",
+    "alt": "A red sandstone marker inscribed on two sides. The sunlit side reads ‘Empty roads. Green spaces. Walking. Space to think…’, and the side in shadow reads ‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones’.",
     "photos": [
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-104.jpg"
     ]
@@ -2865,14 +2865,16 @@
     "alt": "Two volunteers stand smiling with spades beside a freshly dug planting hole, one in a vest from The People’s Project.",
     "caption": "Volunteers planting at Mountainhall",
     "photos": [
-      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_01.jpg"
+      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_01.jpg",
+      "forest_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_01.jpg"
     ]
   },
   {
     "alt": "A small holly, its roots wrapped in a card, sits in the soil beside a wooden stake.",
     "caption": "A small holly, planted with a card around its roots",
     "photos": [
-      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_02.jpg"
+      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_02.jpg",
+      "forest_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_02.jpg"
     ]
   },
   {
@@ -2885,7 +2887,8 @@
     "alt": "Close view of hands holding a small holly, its roots wrapped in a card, ready for planting.",
     "caption": "A small holly wrapped in a card, ready for planting",
     "photos": [
-      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_04.jpg"
+      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_04.jpg",
+      "forest_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_04.jpg"
     ]
   },
   {
@@ -2962,7 +2965,8 @@
     "alt": "Volunteers, one in a vest from The People’s Project, stand in the meadow listening to a tree planting demonstration.",
     "caption": "Volunteers listen to a tree planting demonstration",
     "photos": [
-      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_16.jpg"
+      "dumfries_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_16.jpg",
+      "forest_planting/remembering_together_mountainhall_treeplanting_image-tsbeall_16.jpg"
     ]
   },
   {
@@ -3072,6 +3076,511 @@
     "photos": [
       "dumfries_crichton_planting/remembering_together_crichton_72dpi-212.jpg",
       "phase_2/remembering_together_crichton_72dpi-212.jpg"
+    ]
+  },
+  {
+    "alt": "A team in helmets and protective clothing pours glowing molten bronze into moulds in a workshop.",
+    "caption": "Casting bronze for the markers",
+    "photos": [
+      "markers_fabrication/marker-fabrication-1.JPG"
+    ]
+  },
+  {
+    "alt": "The words ‘A Community’ in raised lettering on a curved clay panel, with clay walls built around it on a workbench.",
+    "caption": "‘A Community’, one of the curved lettering panels in the making",
+    "photos": [
+      "markers_fabrication/marker-fabrication-2.JPG"
+    ]
+  },
+  {
+    "alt": "A hand holds the white plaster pattern for the memorial’s round plaque, reading ‘The Dispersed Memorial Forest’ beside a cluster of leaves, and around the edge ‘A Community Covid Memorial for Dumfries and Galloway’.",
+    "caption": "The plaster pattern for the bronze plaque",
+    "photos": [
+      "markers_fabrication/marker-fabrication-3.JPG"
+    ]
+  },
+  {
+    "alt": "Close view of raised handwritten lettering on curved clay panels, laid out on a workbench.",
+    "caption": "Handwritten lettering, modelled for the markers",
+    "photos": [
+      "markers_fabrication/marker-fabrication-4.JPG"
+    ]
+  },
+  {
+    "alt": "Four curved bronze panels, fresh from casting, with parts of the words ‘Lockdown Loneliness &’ and ‘Memorial Forest’ in raised lettering.",
+    "caption": "Bronze lettering, fresh from casting",
+    "photos": [
+      "markers_fabrication/marker-fabrication-5.JPG"
+    ]
+  },
+  {
+    "alt": "Flames flicker over a mould for the memorial’s round plaque, with the words ‘The Dispersed Memorial Forest’ in reverse.",
+    "caption": "Preparing the mould for the bronze plaque",
+    "photos": [
+      "markers_fabrication/marker-fabrication-6.JPG"
+    ]
+  },
+  {
+    "alt": "The memorial’s round plaque, newly cast in bronze and still rough and unpolished, reading ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The bronze plaque, newly cast",
+    "photos": [
+      "markers_fabrication/marker-fabrication-7.JPG"
+    ]
+  },
+  {
+    "alt": "Two hands tie a teal ribbon with a handwritten message to a branch of the Tree of Remembrance.",
+    "caption": "Tying a ribbon to the Tree of Remembrance",
+    "photos": [
+      "phase_1/1-rememberingtogetherdg_tyingribbonontreeofremembrance_stranraer10092022_imagetsbeall_09.jpg"
+    ]
+  },
+  {
+    "alt": "Adults and children make block-printed postcards together at an outdoor table in Stranraer.",
+    "caption": "Making postcards together in Stranraer",
+    "photos": [
+      "phase_1/2-rememberingtogetherdg_stranraer_leanne-and-may_10092022_imagegregor.jpg",
+      "postcards_dg/2-rememberingtogetherdg_stranraer_leanne-and-may_10092022_imagegregor.jpg"
+    ]
+  },
+  {
+    "alt": "A hand holds up a pink postcard with a printed branch and hearts, titled ‘A nurses’ wish’. It reads: ‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones.’",
+    "caption": "‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones.’",
+    "photos": [
+      "phase_1/3-rememberingtogetherdg_a-nurses-wish_postcard_imagetsbeall 12.15.20.jpg",
+      "postcards_dg/3-rememberingtogetherdg_a-nurses-wish_postcard_imagetsbeall 12.15.20.jpg"
+    ]
+  },
+  {
+    "alt": "A visitor ties a ribbon to the Tree of Remembrance, beside a wooden sign asking ‘What do you want to remember about Lockdown?’",
+    "caption": "‘What do you want to remember about Lockdown?’",
+    "photos": [
+      "phase_1/4-rememberingtogetherdg_whatdoyouwanttoremember_imagetsbeall_unexpected_garden.jpg",
+      "postcards_dg/4-rememberingtogetherdg_whatdoyouwanttoremember_imagetsbeall_unexpected_garden.jpg"
+    ]
+  },
+  {
+    "alt": "Wooden printing blocks carved with leaves and branches, with coloured pens and handwritten cards. The cards ask ‘How would you like to mark your experiences during Lockdown?’ and ‘About Lockdown, what do you wish you could forget or let go of?’",
+    "caption": "Printing blocks and questions about lockdown",
+    "photos": [
+      "phase_1/copy_of_remembering_together_wbf22_high_res64_image_colin_tennant.jpg",
+      "postcards_dg/copy_of_remembering_together_wbf22_high_res64_image_colin_tennant.jpg"
+    ]
+  },
+  {
+    "alt": "Two people lean over an outdoor table, printing leaves onto a branch on a pink postcard.",
+    "caption": "Printing a postcard, leaf by leaf",
+    "photos": [
+      "phase_1/img_1881.jpg",
+      "postcards_dg/img_1881.jpg"
+    ]
+  },
+  {
+    "alt": "Postcards printed with branches, leaves and seeds hang from a line, above people sitting on the grass at an outdoor festival.",
+    "caption": "Printed postcards hung on the line",
+    "photos": [
+      "phase_1/img_1886.jpg",
+      "postcards_dg/img_1886.jpg"
+    ]
+  },
+  {
+    "alt": "A handwritten card pegged to a line reads: ‘The sense of togetherness and community. Neighbours helping neighbours, checking in with friends and family (even if it was over Zoom) and the collective feeling that we were all in it together. Let go of the lack of hugs + human connection.’",
+    "caption": "‘The sense of togetherness and community. Neighbours helping neighbours…’",
+    "photos": [
+      "phase_1/img_1889.jpg",
+      "postcards_dg/img_1889.jpg"
+    ]
+  },
+  {
+    "alt": "A person smiles and holds up a postcard printed with a bare tree, in front of the ribbons on the Tree of Remembrance.",
+    "caption": "A postcard made beside the Tree of Remembrance",
+    "photos": [
+      "phase_1/img_2198.jpg",
+      "postcards_dg/img_2198.jpg"
+    ]
+  },
+  {
+    "alt": "A person beside the Tree of Remembrance holds up a handwritten card: ‘An opportunity to re-think our role as the human race on this beautiful planet earth – reconnect and heal our relationship with nature’, with a heart drawn at each end.",
+    "caption": "‘An opportunity to re-think our role as the human race on this beautiful planet earth – reconnect and heal our relationship with nature’",
+    "photos": [
+      "phase_1/img_2210.jpg",
+      "postcards_dg/img_2210.jpg"
+    ]
+  },
+  {
+    "alt": "Orange, teal and purple ribbons hang from the Tree of Remembrance, one carrying a handwritten message to someone who is missed.",
+    "photos": [
+      "phase_1/img_2217.jpg"
+    ]
+  },
+  {
+    "alt": "A person holds up a green postcard printed with a branching yellow tree.",
+    "caption": "A printed postcard of a tree",
+    "photos": [
+      "phase_1/img_2220.jpg",
+      "postcards_dg/img_2220.jpg"
+    ]
+  },
+  {
+    "alt": "A hand holds up a card in front of the Tree of Remembrance and Biddall’s Bridge, the suspension footbridge over the River Nith in Dumfries. Under the question ‘About the pandemic, what do you want to remember?’ is written: ‘The quiet & time. The focus on family & what’s important. A special time in my daughter’s childhood.’",
+    "caption": "‘The quiet & time. The focus on family & what’s important.’",
+    "photos": [
+      "phase_1/img_2342.jpg",
+      "postcards_dg/img_2342.jpg"
+    ]
+  },
+  {
+    "alt": "A person leans over a table to write a message at Wigtown Book Festival, with the Tree of Remembrance and its ribbons behind.",
+    "caption": "Writing a message at Wigtown Book Festival",
+    "photos": [
+      "phase_1/remembering_together_wbf22_high_res57_image_colin_tennant.jpg",
+      "postcards_dg/remembering_together_wbf22_high_res57_image_colin_tennant.jpg"
+    ]
+  },
+  {
+    "alt": "Ribbons stream from the Tree of Remembrance, as people make postcards at a table behind.",
+    "caption": "Ribbons on the Tree of Remembrance",
+    "photos": [
+      "phase_1/rememberingtogetherdg_imagegregoranderson_croppedhorizontal.jpg"
+    ]
+  },
+  {
+    "alt": "A person smiles across a café table with a slice of cake and a set of Conversation Cards, including one titled ‘Archive’ and one titled ‘Chorus’.",
+    "caption": "Sharing ideas over cake and Conversation Cards",
+    "photos": [
+      "phase_1/sharing-ideas_kirkcudbright-1.jpg"
+    ]
+  },
+  {
+    "alt": "A wooden sign on the grass reads ‘Remembering Together, Dumfries & Galloway’ and ‘Tree of Remembrance. Leave a memory or honour someone’, with ribbons blowing behind.",
+    "caption": "‘Tree of Remembrance. Leave a memory or honour someone’",
+    "photos": [
+      "tree_of_remembrance/01_IMG_1850.jpg"
+    ]
+  },
+  {
+    "alt": "The Tree of Remembrance, its bare branches streaming with coloured ribbons, as people make postcards at a table behind.",
+    "caption": "The Tree of Remembrance",
+    "photos": [
+      "tree_of_remembrance/02_10_RememberingTogetherDG_imageGregorAnderson_full.jpg"
+    ]
+  },
+  {
+    "alt": "Two hands tie a teal ribbon with a handwritten message to a branch of the Tree of Remembrance.",
+    "caption": "Tying a ribbon to the Tree of Remembrance",
+    "photos": [
+      "tree_of_remembrance/03_1-RememberingTogetherDG_TyingRibbononTreeofRemembrance_Stranraer10092022_imagetsBeall_09.jpg"
+    ]
+  },
+  {
+    "alt": "Three orange ribbons with handwritten messages. One reads: ‘I remember my beloved grandparents celebrating their 70th wedding anniversary alone!’ The others remember a couple ‘with love’, and a much-loved granny.",
+    "caption": "‘I remember my beloved grandparents celebrating their 70th wedding anniversary alone!’",
+    "photos": [
+      "tree_of_remembrance/04_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_01_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Three blue ribbons with handwritten messages. One reads: ‘Lockdown Loneliness & Recovering Together’. The others remember great-grandparents, and a friend ‘always remembered for your love of literature’, from their book club.",
+    "caption": "‘Lockdown Loneliness & Recovering Together’",
+    "photos": [
+      "tree_of_remembrance/05_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_02_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Three red ribbons with handwritten messages: ‘Remembering how families come together’, ‘Me and my sister doin a treasure hunt’ and ‘Doing home schooling in pyjamas’, with a small heart.",
+    "caption": "‘Remembering how families come together’",
+    "photos": [
+      "tree_of_remembrance/06_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_03_LR.jpg"
+    ]
+  },
+  {
+    "alt": "A person leans over a table to write a message at Wigtown Book Festival, with the Tree of Remembrance and its ribbons behind.",
+    "caption": "Writing a message at Wigtown Book Festival",
+    "photos": [
+      "tree_of_remembrance/07_5_Remembering Together WBF22 High Res57_Image Colin Tennant.jpg"
+    ]
+  },
+  {
+    "alt": "Orange, teal and purple ribbons hang from the Tree of Remembrance, one carrying a handwritten message to someone who is missed.",
+    "photos": [
+      "tree_of_remembrance/08_IMG_2217.jpg"
+    ]
+  },
+  {
+    "alt": "Two ribbons with handwritten messages, one to a mum who is loved and missed. The other reads ‘You were a great dad and granda’.",
+    "caption": "‘You were a great dad and granda’",
+    "photos": [
+      "tree_of_remembrance/09_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_04_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Three blue ribbons with handwritten messages: ‘Family time’ beside a smiling face, ‘Future for funfairs’ with four hearts, and ‘Thinking of Nana + Papa’.",
+    "caption": "‘Future for funfairs’",
+    "photos": [
+      "tree_of_remembrance/10_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_05_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Three orange ribbons with handwritten messages. One reads: ‘A time we had to reflect on where we are as humanity and the impact we are having on our home planet and how we need to change and adapt to live in harmony’. The others remember a grandma, with drawings of houses and hills, and a dad.",
+    "caption": "‘A time we had to reflect on where we are as humanity… and how we need to change and adapt to live in harmony’",
+    "photos": [
+      "tree_of_remembrance/11_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_06_LR.jpg"
+    ]
+  },
+  {
+    "alt": "The Tree of Remembrance stands on the grass at an outdoor event, covered in coloured ribbons, beside a sign reading ‘Tree of Remembrance. Leave a memory or honour someone’.",
+    "caption": "The Tree of Remembrance at a community event",
+    "photos": [
+      "tree_of_remembrance/12_IMG_1868.jpg"
+    ]
+  },
+  {
+    "alt": "Two raised hands tie purple and orange ribbons to a branch of the Tree of Remembrance.",
+    "caption": "Tying ribbons to the Tree of Remembrance",
+    "photos": [
+      "tree_of_remembrance/13_Image Credit_ ts Beall _ IMG_2538.jpg"
+    ]
+  },
+  {
+    "alt": "Two purple ribbons with handwritten messages. One, in a child’s writing, is to a great-granny: ‘I hope you had a lovely life’. The other remembers someone by name, with a heart.",
+    "caption": "‘I hope you had a lovely life’",
+    "photos": [
+      "tree_of_remembrance/14_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_07_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Three red ribbons with handwritten messages: ‘To my three brothers’, ‘To Gran, we miss you but I remember your sense of humour’ and ‘Halloween sweeties’.",
+    "caption": "‘To Gran, we miss you but I remember your sense of humour’",
+    "photos": [
+      "tree_of_remembrance/15_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_08_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Two teal ribbons with handwritten messages, one ‘with love from your beloved’, the other from grandparents to a grandchild who has died.",
+    "photos": [
+      "tree_of_remembrance/16_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_09_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Ribbons stream from the Tree of Remembrance, as people make postcards at a table behind.",
+    "caption": "Ribbons on the Tree of Remembrance",
+    "photos": [
+      "tree_of_remembrance/17_9_RememberingTogetherDG_imageGregorAnderson_croppedHorizontal.jpg"
+    ]
+  },
+  {
+    "alt": "Two orange ribbons with handwritten messages. One reads ‘Miss you, always in love’. The other wishes a mum happy birthday: ‘Your light always shines’, with a heart.",
+    "caption": "‘Your light always shines’",
+    "photos": [
+      "tree_of_remembrance/18_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_10_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Two blue ribbons with handwritten messages: ‘My family’, with a heart, and ‘Forest walks’.",
+    "caption": "‘Forest walks’",
+    "photos": [
+      "tree_of_remembrance/19_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_11_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Three orange ribbons with handwritten messages. One reads: ‘A huge rememberance to all my friends + family who I will always miss’. The others are in loving memory of people who are missed.",
+    "caption": "‘A huge rememberance to all my friends + family who I will always miss’",
+    "photos": [
+      "tree_of_remembrance/20_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_12_LR.jpg"
+    ]
+  },
+  {
+    "alt": "The Tree of Remembrance at night at Kirkcudbright Festival of Light, its ribbons lit in pink and purple, beside a sign reading ‘Tree of Remembrance. Leave a memory or honour someone’.",
+    "caption": "The Tree of Remembrance at Kirkcudbright Festival of Light",
+    "photos": [
+      "tree_of_remembrance/21_IMG_2561.jpg"
+    ]
+  },
+  {
+    "alt": "A person ties a ribbon to the Tree of Remembrance at dusk at Kirkcudbright Festival of Light, among small lanterns and ribbons lit in pink and purple.",
+    "caption": "Tying a ribbon to the Tree of Remembrance at dusk",
+    "photos": [
+      "tree_of_remembrance/22_IMG_2541.jpg"
+    ]
+  },
+  {
+    "alt": "An adult helps a child tie a ribbon to the Tree of Remembrance, lit in purple at dusk at Kirkcudbright Festival of Light.",
+    "caption": "Tying a ribbon together",
+    "photos": [
+      "tree_of_remembrance/23_IMG_2546.jpg"
+    ]
+  },
+  {
+    "alt": "An adult and child tie a ribbon to the Tree of Remembrance at night at Kirkcudbright Festival of Light, its ribbons lit in blue.",
+    "caption": "A ribbon tied by night",
+    "photos": [
+      "tree_of_remembrance/24_IMG_2556.jpg"
+    ]
+  },
+  {
+    "alt": "Two blue ribbons with handwritten messages to those who are missed. One reads: ‘Papa, we miss you so much’, from all the grandchildren.",
+    "photos": [
+      "tree_of_remembrance/25_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_13_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Two purple ribbons with handwritten messages, one reading ‘I love you, Queen E’ and the other ‘In memory of HRH Queen Elizabeth’.",
+    "caption": "Ribbons in memory of Queen Elizabeth",
+    "photos": [
+      "tree_of_remembrance/26_CovidMemorialForestDG_ARCHIVE_TreeofRemembrance-Ribbon_14_LR.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of alder leaves, a catkin and a green cone. Handwritten notes read: 28m; 60 years; cone shaped; water lover, grows in moist ground near rivers and ponds.",
+    "caption": "Alder, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Alder.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of two red and green apples on a branch. Handwritten notes read: non-native; 10m; more than 6,000 cultivated varieties (crab apple: native).",
+    "caption": "Apple, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Apple.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of aspen leaves and catkins. Handwritten notes read: quaking aspen (tremula); 25m; knobbly twigs; lichen supported on older trees; in Celtic mythology the trembling was said to be communicating with the next life or world.",
+    "caption": "Aspen, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Aspen.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a beech leaf and nut case. Handwritten notes read: 40m; domed crown; Queen of British trees; forked twigs traditionally used for divining.",
+    "caption": "Beech, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Beech.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of two downy birch leaves on a twig. Handwritten notes read: 30m; grows further north globally than any other broadleaf; light, open canopy suitable for grasses, bluebells etc.",
+    "caption": "Downy birch, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Downy-Birch.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of an English oak leaf and acorn. Handwritten notes read: supports more life than any other native species; 20–40m; oaks shorten with age to extend their lifespan; see also sessile oaks.",
+    "caption": "English oak, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/English-Oak.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of an orange field maple leaf. Handwritten notes read: 20m; 350 years; traditionally used for wood carving and musical instruments; air pollution resistant.",
+    "caption": "Field maple, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Field-Maple.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of grey willow leaves and catkins. Handwritten notes read: 10m; scruffy, loves damp woodland; other native willows: bay, goat; willows associated with sadness and mourning.",
+    "caption": "Grey willow, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Grey-Willow.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of hawthorn leaves, red berries and white flowers. Handwritten notes read: 15m; dense & thorny; signalling the change of season.",
+    "caption": "Hawthorn, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Hawthorn.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of holly leaves and red berries. Handwritten notes read: 15m; 300 years; dense cover provides nesting for birds, berries are a food source in winter for birds and small mammals.",
+    "caption": "Holly, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Holly.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a horse chestnut leaf and a conker in its spiky case. Handwritten notes read: non-native (Balkans); 40m; 300 years; rare in woodlands; introduced 16th century.",
+    "caption": "Horse chestnut, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Horse-Chestnut.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of rowan leaves and a cluster of red berries. Handwritten notes read: 15m; 200 years; mystical history and associations; can suffer from browsing deer.",
+    "caption": "Rowan, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Rowan.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a silver birch leaf and two catkins. Handwritten notes read: 30m; tissue paper-like bark; catkins in April & May; symbol of renewal and purification: birch besoms.",
+    "caption": "Silver birch, drawn by Katie Anderson",
+    "photos": [
+      "tree_sketches/Silver-Birch.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree beside a curved bench with a winding line along its seat, labelled ‘seating with embedded design’.",
+    "caption": "‘Seating with embedded design’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-1.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree beside a block with a small arched niche and a shallow bowl on top, labelled ‘holder for offerings & gifts’.",
+    "caption": "‘Holder for offerings & gifts’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-2.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree inside a round guard with a winding band across it, labelled ‘creative container or protection street furniture’.",
+    "caption": "‘Creative container or protection street furniture’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-3.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree with a large round plaque standing at its foot, labelled ‘free standing plaque’.",
+    "caption": "‘Free standing plaque’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-4.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree beside a slender post with coloured ribbons tied around it, labelled ‘fixing post marker’.",
+    "caption": "‘Fixing post marker’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-5.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree with a crescent of paving at its foot, inlaid with a winding line, labelled ‘ground set design’.",
+    "caption": "‘Ground set design’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-6.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree beside a low, squared stone, labelled ‘milestone marker’.",
+    "caption": "‘Milestone marker’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-7.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree beside a tall standing stone, labelled ‘upright marker or stone’.",
+    "caption": "‘Upright marker or stone’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-8.jpg"
+    ]
+  },
+  {
+    "alt": "Drawing of a tree beside a drystone wall with a round plaque set into it, labelled ‘drystone set plaque’.",
+    "caption": "‘Drystone set plaque’, drawn by Katie Anderson",
+    "photos": [
+      "marker_sketches/marker-sketch-9.jpg"
     ]
   }
 ]

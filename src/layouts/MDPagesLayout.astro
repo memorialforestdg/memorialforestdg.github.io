@@ -16,6 +16,10 @@ interface Props {
     flourishClasses?: Array<string>
     collectionId?: keyof DataEntryMap
     albumId?: string
+    albumHeading?: string
+    // An optional second gallery, shown before the main one
+    firstAlbumId?: string
+    firstAlbumHeading?: string
   }
 }
 
@@ -28,8 +32,18 @@ const {
   bannerAlt,
   flourishClasses,
   collectionId,
-  albumId
+  albumId,
+  albumHeading,
+  firstAlbumId,
+  firstAlbumHeading
 } = Astro.props.frontmatter
+
+const galleries = collectionId
+  ? [
+      {id: firstAlbumId, heading: firstAlbumHeading},
+      {id: albumId, heading: albumHeading}
+    ].filter((gallery) => gallery.id)
+  : []
 
 const images = import.meta.glob<{default: ImageMetadata}>(
   '../images/**/*.{png,PNG,jpg,JPG,jpeg,svg,webp,avif}'
@@ -55,22 +69,25 @@ const BannerImage = banner?.default as ImageMetadata
             <slot />
             <hr />
           </Flourish>
-          <div class="gallery__wrap">
-            {
-              collectionId && albumId ? (
-                <Gallery
-                  collectionId={collectionId}
-                  albumId={albumId}
-                  galleryWrapperClasses={'nt-4'}
-                  galleryUlClasses={
-                    'pa-0 list flex flex-wrap gap-2 justify-center'
-                  }
-                  cellLiClasses={'pa-0 ma-0 shadow-hover grow'}
-                  cellClasses={'pa-0 ma-0 bg-brand-purple br1'}
-                />
-              ) : null
-            }
-          </div>
+          {
+            galleries.map(({id, heading}) => (
+              <>
+                {heading && <h2 class="tc f3 pb-3">{heading}</h2>}
+                <div class="gallery__wrap">
+                  <Gallery
+                    collectionId={collectionId}
+                    albumId={id}
+                    galleryWrapperClasses={heading ? '' : 'nt-4'}
+                    galleryUlClasses={
+                      'pa-0 list flex flex-wrap gap-2 justify-center'
+                    }
+                    cellLiClasses={'pa-0 ma-0 shadow-hover grow'}
+                    cellClasses={'pa-0 ma-0 bg-brand-purple br1'}
+                  />
+                </div>
+              </>
+            ))
+          }
         </div>
       </div>
     </div>
