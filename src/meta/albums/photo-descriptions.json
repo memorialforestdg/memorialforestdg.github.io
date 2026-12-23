@@ -33,6 +33,7 @@
   },
   {
     "alt": "The top of a red sandstone marker, with a round bronze plaque reading ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The memorial’s bronze plaque on a red sandstone marker",
     "photos": [
       "dumfries_visit/01_remembering_together_dumfries_celebration_72dpi-5.jpg",
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-5.jpg"
@@ -47,6 +48,7 @@
   },
   {
     "alt": "A red sandstone marker inscribed by hand: ‘Remember the kindness of neighbours who went the extra mile to help others’.",
+    "caption": "‘Remember the kindness of neighbours who went the extra mile to help others’",
     "photos": [
       "dumfries_visit/03_remembering_together_dumfries_celebration_72dpi-56.jpg"
     ]
@@ -67,12 +69,14 @@
   },
   {
     "alt": "A red sandstone marker with a bronze plaque on the lawn below the white Mountainhall Treatment Centre, with young trees planted behind.",
+    "caption": "The red sandstone marker at Mountainhall Treatment Centre",
     "photos": [
       "dumfries_visit/06_rememberingtogether_mountainhalloccupationalhealth-imagekainsta.jpg"
     ]
   },
   {
     "alt": "A person leans close to read a red sandstone marker, inscribed: ‘I want to remember the stillness, the quiet, the calm, & the time & space to think & see. I lost my mother to Covid. I want to remember her…’",
+    "caption": "‘I want to remember the stillness, the quiet, the calm, & the time & space to think & see. I lost my mother to Covid. I want to remember her…’",
     "photos": [
       "dumfries_visit/07_remembering_together_dumfries_celebration_72dpi-79.jpg",
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-79.jpg"
@@ -86,6 +90,7 @@
   },
   {
     "alt": "The foot of a red sandstone marker among daisies, inscribed: ‘I wish I could let go of being in survival mode. One day I will look back and see all I achieved!’",
+    "caption": "‘I wish I could let go of being in survival mode. One day I will look back and see all I achieved!’",
     "photos": [
       "dumfries_visit/09_remembering_together_dumfries_celebration_72dpi-43.jpg",
       "dumfries_gathering/remembering_together_dumfries_celebration_72dpi-43.jpg"
@@ -121,6 +126,7 @@
   },
   {
     "alt": "People walk to the memorial along a path beneath a large tree, carrying bright remembrance ribbons on canes.",
+    "caption": "Carrying remembrance ribbons to the memorial",
     "photos": [
       "moffat_visit/2_remembering_together_celebration_moffat_72dpi-15.jpg"
     ]
@@ -140,6 +146,7 @@
   },
   {
     "alt": "A circle of paving stones inlaid with bronze, ringed by bright remembrance ribbons, with young memorial trees all around.",
+    "caption": "The memorial circle, inlaid with bronze and ringed by remembrance ribbons",
     "photos": [
       "moffat_visit/5_remembering_together_celebration_moffat_72dpi-149.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-149.jpg"
@@ -147,6 +154,7 @@
   },
   {
     "alt": "Paving in the memorial circle inscribed by hand, ‘Forest walks’, beside bronze lettering that includes ‘A community Covid’.",
+    "caption": "‘Forest walks’, inscribed in the memorial circle",
     "photos": [
       "moffat_visit/6_remembering_together_celebration_moffat_72dpi-120.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-120.jpg"
@@ -154,6 +162,7 @@
   },
   {
     "alt": "Paving in the memorial circle inscribed by hand: ‘I want to forget not being to go any where and not being able to go and see family’.",
+    "caption": "‘I want to forget not being to go any where and not being able to go and see family’",
     "photos": [
       "moffat_visit/7_remembering_together_celebration_moffat_72dpi-122.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-122.jpg"
@@ -161,6 +170,7 @@
   },
   {
     "alt": "Paving in the memorial circle inscribed by hand, ‘Lots of sadness’, below bronze lettering reading ‘Dumfries & Galloway’.",
+    "caption": "‘Lots of sadness’, inscribed in the memorial circle",
     "photos": [
       "moffat_visit/8_remembering_together_celebration_moffat_72dpi-127.jpg",
       "moffat_gathering/remembering_together_celebration_moffat_72dpi-127.jpg"
@@ -186,18 +196,21 @@
   },
   {
     "alt": "The oak bench, carved with the words ‘Remembering Together’, beside a half circle of sandstone paving inlaid with bronze lettering.",
+    "caption": "The oak bench, carved with ‘Remembering Together’, and sandstone paving inlaid with bronze lettering",
     "photos": [
       "sanquhar_visit/05_covidmemorialforestdg_sanquhar_bellcrescentpark-imagetsbeall_4.jpg"
     ]
   },
   {
     "alt": "A round bronze plaque set into sandstone paving reads ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The memorial’s bronze plaque, set into sandstone paving",
     "photos": [
       "sanquhar_visit/06_remembering_together_sanquhar_celebration_72dpi-4.jpg"
     ]
   },
   {
     "alt": "Close view of handwritten lettering cast in bronze and set into sandstone paving, with the word ‘Loneliness’.",
+    "caption": "‘Loneliness’, in handwriting cast in bronze",
     "photos": [
       "sanquhar_visit/07_remembering_together_sanquhar_celebration_72dpi-5.jpg",
       "sanquhar_gathering/remembering_together_sanquhar_celebration_72dpi-5.jpg"
@@ -205,6 +218,7 @@
   },
   {
     "alt": "Close view of handwritten lettering cast in bronze and set into sandstone paving, with the word ‘Recovering’.",
+    "caption": "‘Recovering’, in handwriting cast in bronze",
     "photos": [
       "sanquhar_visit/08_remembering_together_sanquhar_celebration_72dpi-10.jpg",
       "sanquhar_gathering/remembering_together_sanquhar_celebration_72dpi-10.jpg"
@@ -243,6 +257,7 @@
   },
   {
     "alt": "Two ambulance staff in green uniform look at the tall red sandstone marker, with bunting and ribbons along the fence.",
+    "caption": "Ambulance staff visit the red sandstone marker",
     "photos": [
       "stranraer_visit/02_remembering_together_celebration_stranraer_72dpi-129.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-129.jpg",
@@ -251,6 +266,7 @@
   },
   {
     "alt": "The tall red sandstone marker, inscribed with handwritten messages, stands on a half circle of paving inlaid with bronze lettering.",
+    "caption": "The red sandstone marker, inscribed with handwritten messages",
     "photos": [
       "stranraer_visit/03_remembering_together_celebration_stranraer_72dpi-121.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-121.jpg"
@@ -265,12 +281,14 @@
   },
   {
     "alt": "A round bronze plaque set into paving with a grey stone edge reads ‘The Dispersed Memorial Forest’ beside a cluster of leaves.",
+    "caption": "The memorial’s bronze plaque, set into the paving",
     "photos": [
       "stranraer_visit/05_remembering_together_celebration_stranraer_72dpi-5.jpg"
     ]
   },
   {
     "alt": "The red sandstone marker inscribed by hand: ‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones’.",
+    "caption": "‘I wish to let go of the memory of all the hospital patients who faced illness and death without their friends, family and loved ones’",
     "photos": [
       "stranraer_visit/06_remembering_together_celebration_stranraer_72dpi-1.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-1.jpg"
@@ -278,6 +296,7 @@
   },
   {
     "alt": "A curve of handwritten lettering, cast in bronze and set into the paving, reads ‘Lockdown Loneliness & Recovering Together’.",
+    "caption": "‘Lockdown Loneliness & Recovering Together’, in handwriting cast in bronze",
     "photos": [
       "stranraer_visit/07_remembering_together_celebration_stranraer_72dpi-8.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-8.jpg"
@@ -285,6 +304,7 @@
   },
   {
     "alt": "Close view of the red sandstone marker, inscribed by hand: ‘Remembering how families came together’.",
+    "caption": "‘Remembering how families came together’",
     "photos": [
       "stranraer_visit/08_remembering_together_celebration_stranraer_72dpi-3.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-3.jpg"
@@ -295,6 +315,636 @@
     "photos": [
       "stranraer_visit/09_remembering_together_celebration_stranraer_72dpi-11.jpg",
       "stranraer_gathering/remembering_together_celebration_stranraer_72dpi-11.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers spread out across the meadow to plant young memorial trees, under a heavy grey sky.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-100.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer strides across the meadow with a bundle of tree guards over one shoulder.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-101.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers walk between rows of newly planted trees, towards dark pines and distant hills.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-107.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-107.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers fix a guard around a newly planted tree, one kneeling to tie it to its stake.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-108.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-108.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers lean in close together to fasten a guard to its stake.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-109.jpg"
+    ]
+  },
+  {
+    "alt": "The artist Katie Anderson smiles while speaking into a microphone, beside a gazebo hung with handwritten memories.",
+    "caption": "Artist Katie Anderson, beside a gazebo hung with handwritten memories",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-11.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer digs a planting hole beside a wooden stake, as another waits with the tree guard.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-110.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers work together to fit a mesh guard around a young tree.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-112.jpg"
+    ]
+  },
+  {
+    "alt": "Small groups of volunteers at work across a wide meadow of young trees, beneath dramatic clouds.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-113.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer carries a tree guard across the meadow, with bare trees behind.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-114.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers plant a tree together, with spades, stakes and guards laid out on the grass around them.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-115.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-115.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv smiles and holds up a small sapling ready for planting, while talking with another person in the meadow.",
+    "caption": "Nicholas Major of TreeSurv with a sapling ready for planting",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-120.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-120.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a volunteer holding a small sapling, with more in a canvas planting bag at their side.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-122.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer pushes a spade into the ground, as others stand by with a sapling to plant.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-123.jpg"
+    ]
+  },
+  {
+    "alt": "A tall flag reading ‘Remembering Together, Dumfries & Galloway’ flies over the meadow as volunteers plant trees behind it.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-126.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-126.jpg"
+    ]
+  },
+  {
+    "alt": "Two spades stand upright in the grass among newly planted trees.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-127.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-127.jpg"
+    ]
+  },
+  {
+    "alt": "Handwritten memories of the pandemic hang from bulldog clips under a green gazebo, one reading: ‘To help neighbours & friends. New friendships were made’.",
+    "caption": "‘To help neighbours & friends. New friendships were made’: one of the handwritten memories of the pandemic",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-130.jpg"
+    ]
+  },
+  {
+    "alt": "Someone writes on a small card at a table with coloured pens and a handwritten prompt about what to remember.",
+    "caption": "Writing a card in answer to a prompt about what to remember",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-134.jpg"
+    ]
+  },
+  {
+    "alt": "A person speaks into a microphone under a gazebo hung with handwritten memories, as another listens.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-24.jpg"
+    ]
+  },
+  {
+    "alt": "A person reads aloud into a microphone beneath a line of handwritten memories, as another listens.",
+    "caption": "Reading aloud beneath a line of handwritten memories",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-28.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-28.jpg"
+    ]
+  },
+  {
+    "alt": "A speaker smiles as they address the gathering, holding a microphone and a booklet.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-29.jpg"
+    ]
+  },
+  {
+    "alt": "Rows of wooden stakes mark where trees will grow in a wide meadow, below dark pines and snow-dusted hills under heavy cloud.",
+    "caption": "Wooden stakes mark where the trees will grow",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-34.jpg"
+    ]
+  },
+  {
+    "alt": "About fifteen people gather for a group photo in the meadow, beside a tall ‘Remembering Together’ flag.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-36.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-36.jpg"
+    ]
+  },
+  {
+    "alt": "A meadow set with wooden stakes stretches to a line of dark pines, beneath snow-dusted hills and a vast grey sky.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-37.jpg"
+    ]
+  },
+  {
+    "alt": "Four people gather around a sapling and a wooden sign reading ‘The Dispersed Memorial Forest, a Community Covid Memorial, Tree Planting Today 11am’.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-40.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-40.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-40.jpg"
+    ]
+  },
+  {
+    "alt": "A tree planting demonstration: a person holds up a sapling by its stem as volunteers watch.",
+    "caption": "A tree planting demonstration",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-43.jpg"
+    ]
+  },
+  {
+    "alt": "A tree planting demonstration: a person holds a sapling in one hand and a tree guard in the other as volunteers look on.",
+    "caption": "A tree planting demonstration, with a sapling and its guard",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-44.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers stand in a wide circle in the meadow, listening to instructions before planting.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-45.jpg"
+    ]
+  },
+  {
+    "alt": "A person walks through the meadow with a spade and a canvas bag full of saplings.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-47.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-47.jpg"
+    ]
+  },
+  {
+    "alt": "One volunteer digs beside a stake while another stands ready with a tree guard.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-56.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers crouch around a newly planted tree, as one presses the soil down with both hands.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-58.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of hands in knitted wrist warmers firming the soil around a newly planted tree.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-59.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers share a smile as they work, one with a spade and the other holding a tree guard.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-62.jpg"
+    ]
+  },
+  {
+    "alt": "A group of volunteers gather closely around one young tree, helping each other to set its guard in place.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-68.jpg"
+    ]
+  },
+  {
+    "alt": "Newly planted trees and wooden stakes fill an empty meadow, with pines and hills beyond.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-73.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-73.jpg"
+    ]
+  },
+  {
+    "alt": "One volunteer steadies a tree guard while another kneels to secure it at the base.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-75.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer lifts a tall guard into place over a young tree, with hills beyond.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-77.jpg"
+    ]
+  },
+  {
+    "alt": "A hand holds up a tiny green seedling, with soil still clinging to its roots.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-81.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_moffat_72dpi-81.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers work side by side among rows of young trees, with pines and hills beyond.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-83.jpg"
+    ]
+  },
+  {
+    "alt": "Two smiling volunteers stand either side of a newly planted tree, with a spade and a spare guard.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-86.jpg"
+    ]
+  },
+  {
+    "alt": "People gather around a table under two gazebos, with saplings waiting to be planted beside the path.",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-9.jpg"
+    ]
+  },
+  {
+    "alt": "Bright postcards printed with leaves hang from wooden pegs, asking: ‘About the pandemic, what do you want to remember?’",
+    "caption": "‘About the pandemic, what do you want to remember?’ Postcards at the planting",
+    "photos": [
+      "moffat_planting/rememberingtogetherdg_treeplanting_moffat_72dpi-91.jpg"
+    ]
+  },
+  {
+    "alt": "The plaster pattern for the memorial’s bronze plaque, on a linen cloth. It reads ‘The Dispersed Memorial Forest’, with a raised leaf beside the words.",
+    "caption": "The plaster pattern for the memorial’s bronze plaque",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-1.jpg"
+    ]
+  },
+  {
+    "alt": "People gather with hot drinks in the garden’s polytunnel, around a table of handwritten prompts and cards.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-10.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a young tree’s bare roots, held above the planting hole.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-100.jpg"
+    ]
+  },
+  {
+    "alt": "Two smiling people stand either side of a young tree, one waving a muddy hand.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-101.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers gather round a young tree as one kneels to steady its trunk over the planting hole.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-103.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_stranraer_72dpi-103.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a gloved hand steadying the trunk of a young tree, with spades at the ready behind.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-104.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_stranraer_72dpi-104.jpg"
+    ]
+  },
+  {
+    "alt": "Seven volunteers smile around a tree they are planting, with spades in hand and a mound of fresh soil in front.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-106.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-106.jpg"
+    ]
+  },
+  {
+    "alt": "Many hands steady a young tree as volunteers work closely together around it.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-108.jpg"
+    ]
+  },
+  {
+    "alt": "The artists t s Beall (left) and Katie Anderson (right) take a break among the raised beds of the community garden.",
+    "caption": "Artists t s Beall (left) and Katie Anderson (right)",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-110.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers line up behind a young tree, smiling, with their spades beside them.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-111.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_stranraer_72dpi-111.jpg"
+    ]
+  },
+  {
+    "alt": "People stand together in the polytunnel, listening.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-17.jpg"
+    ]
+  },
+  {
+    "alt": "A speaker addresses the gathering in the polytunnel, seen through flowering plants.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-19.jpg"
+    ]
+  },
+  {
+    "alt": "Colourful printed postcards of trees and leaves, asking: ‘About the pandemic, what do you wish you could forget or let go of?’",
+    "caption": "‘About the pandemic, what do you wish you could forget or let go of?’ Postcards at the planting",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-2.jpg"
+    ]
+  },
+  {
+    "alt": "A wide view of the polytunnel, where people stand around a planted bed and a table of cards to hear a speaker.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-20.jpg"
+    ]
+  },
+  {
+    "alt": "A speaker wearing a lanyard talks into a microphone, framed by plants in the foreground.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-21.jpg"
+    ]
+  },
+  {
+    "alt": "A speaker holds the microphone in both hands, beside a potting bench in the polytunnel.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-28.jpg"
+    ]
+  },
+  {
+    "alt": "Two handwritten cards on wooden pegs ask ‘Within D+G, how should we collectively remember the pandemic?’ and ‘About the pandemic, what do you want to remember?’",
+    "caption": "Questions for visitors to the planting",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-3.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-3.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_stranraer_72dpi-3.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a speaker with a microphone, with another person in the foreground.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-30.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a speaker smiling as they talk to the gathering.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-31.jpg"
+    ]
+  },
+  {
+    "alt": "A speaker gestures with an open hand while talking to the gathering.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-33.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv speaks into a microphone, looking across to the listeners with one hand in a pocket.",
+    "caption": "Nicholas Major of TreeSurv",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-34.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv smiles while speaking into a microphone, beside the potting bench.",
+    "caption": "Nicholas Major of TreeSurv",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-35.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv talks beside a raised bed of tall, leafy plants as people listen along the length of the polytunnel.",
+    "caption": "Nicholas Major of TreeSurv talks to the group",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-36.jpg"
+    ]
+  },
+  {
+    "alt": "A group photo in the polytunnel, with two people holding up round plaques that read ‘The Dispersed Memorial Forest’. The pale one on the left is the plaster pattern for the bronze, and the reddish one on the right is a copy of the mould before firing.",
+    "caption": "The group with the plaster pattern for the bronze plaque (left) and a copy of the mould before firing (right)",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-39.jpg"
+    ]
+  },
+  {
+    "alt": "A line of volunteers stands along the garden fence with young trees in pots, ready for planting.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-40.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-40.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers smile for a group photo with the young trees, a spade standing ready in the grass.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-41.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv gives a tree planting demonstration, holding a young tree as others watch closely.",
+    "caption": "Nicholas Major of TreeSurv gives a tree planting demonstration",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-43.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_stranraer_72dpi-43.jpg"
+    ]
+  },
+  {
+    "alt": "People stand close together among the stakes and young trees.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-45.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers look on as Nicholas Major of TreeSurv digs a planting hole beside the garden fence.",
+    "caption": "Nicholas Major of TreeSurv digs a planting hole",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-55.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a boot pressing a spade into the grass.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-57.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-57.jpg"
+    ]
+  },
+  {
+    "alt": "Someone digs with a spade among the daffodils.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-58.jpg"
+    ]
+  },
+  {
+    "alt": "A hand holds a slender young tree upright, tied to its cane.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-61.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a hand holding a young tree with its first buds, as another person digs behind.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-62.jpg"
+    ]
+  },
+  {
+    "alt": "Two people lean in, laughing, as another smiles beside the garden fence.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-65.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv kneels, smiling, to demonstrate planting a young tree just out of its pot, its roots still in a round block of soil.",
+    "caption": "Nicholas Major of TreeSurv demonstrates how to plant a young tree",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-66.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of gloved hands breaking up the soil for planting.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-69.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer presses soil around the base of a young tree.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-72.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers’ hands and boots surround a young tree as they fill in the soil.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-73.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers work around a young tree, one holding it straight while another bends to the soil.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-74.jpg"
+    ]
+  },
+  {
+    "alt": "A wooden ‘Remembering Together’ sign by the roadside points the way to the tree planting.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-75.jpg"
+    ]
+  },
+  {
+    "alt": "Volunteers gather along the fence to plant, seen across the garden past compost bins and spades.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-76.jpg"
+    ]
+  },
+  {
+    "alt": "A wooden sign on the grass reads ‘Remembering Together, Dumfries & Galloway’ and ‘The Dispersed Memorial Forest, A Community Covid Memorial, Tree Planting Today 11am’.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-77.jpg"
+    ]
+  },
+  {
+    "alt": "Two people talk as they hold a young tree and its stake in position.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-79.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers fill a planting hole by hand, with a potted tree lying on the grass nearby.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-80.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of two pairs of gloved hands crumbling soil into a planting hole.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-82.jpg",
+      "phase_2/rememberingtogetherdg_treeplanting_stranraer_72dpi-82.jpg"
+    ]
+  },
+  {
+    "alt": "One person holds a potted tree ready while another digs the hole and a third looks on.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-85.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-85.jpg"
+    ]
+  },
+  {
+    "alt": "Three people pose with the young tree they are planting, with Nicholas Major of TreeSurv (right) kneeling to hold its trunk.",
+    "caption": "Nicholas Major of TreeSurv (right) helps to plant a young tree",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-87.jpg"
+    ]
+  },
+  {
+    "alt": "A speaker looks down as they talk into a microphone, while two people beside them smile.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-9.jpg"
+    ]
+  },
+  {
+    "alt": "A smiling volunteer firms the soil around a newly planted tree with one foot.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-91.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv (left) and another person kneel to press soil around a young tree, while a third stands beside it holding a plant pot.",
+    "caption": "Nicholas Major of TreeSurv (left) helps to plant a young tree",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-92.jpg"
+    ]
+  },
+  {
+    "alt": "A volunteer holds up a tall young tree, its roots bare, while another digs the planting hole.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-93.jpg",
+      "forest_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-93.jpg"
+    ]
+  },
+  {
+    "alt": "Close view of a young tree’s long, tangled roots before planting.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-94.jpg"
+    ]
+  },
+  {
+    "alt": "One volunteer holds a young tree while another reaches into the hole to make room for its roots.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-96.jpg"
+    ]
+  },
+  {
+    "alt": "Two volunteers hold a young tree in place between them, its label still tied to a branch.",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-97.jpg"
+    ]
+  },
+  {
+    "alt": "Nicholas Major of TreeSurv kneels to show the roots of a young tree as three people lean in to look.",
+    "caption": "Nicholas Major of TreeSurv shows the roots of a young tree",
+    "photos": [
+      "stranraer_planting/rememberingtogetherdg_treeplanting_stranraer_72dpi-99.jpg"
     ]
   }
 ]
