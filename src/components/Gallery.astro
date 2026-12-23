@@ -16,7 +16,7 @@ import {
   // extrapolateImageDims,
   getAlbumImages,
 } from "../js/imageToolkit.js";
-import { getPhotoDescription } from "../js/photoDescriptions";
+import { getPhotoText } from "../js/photoDescriptions";
 
 type ImageExifMetadata = z.infer<typeof imageExifMetadata>;
 
@@ -127,6 +127,7 @@ const targetCellWidthPx =
         imgs.map(async (item) => {
           const image = copyImageDetails("alt" in item ? item.src : item);
           const alt = "alt" in item ? item.alt : undefined;
+          const photoText = getPhotoText(image);
           const { metadata, lightboxDims, thumbDims, dominantColor } =
             await extractImageData(
               image,
@@ -150,6 +151,7 @@ const targetCellWidthPx =
                 class={`cell_link  ${cellLinkClasses}`}
                 data-pswp-width={lightboxDims.width}
                 data-pswp-height={lightboxDims.height}
+                data-caption={photoText?.caption}
                 target="_blank"
                 data-cropped="true"
               >
@@ -159,7 +161,7 @@ const targetCellWidthPx =
                   formats={["avif", "webp"]}
                   alt={
                     alt ||
-                    getPhotoDescription(image) ||
+                    photoText?.alt ||
                     metadata?.AltTextAccessibility ||
                     metadata?.Description ||
                     collection?.data?.description ||
@@ -220,6 +222,25 @@ const targetCellWidthPx =
   .pswp__counter {
     display: none;
   }
+
+  .pswp__caption {
+    position: absolute;
+    inset-inline: 0;
+    inline-size: fit-content;
+    max-inline-size: min(60ch, 100% - 2rem);
+    margin-inline: auto;
+    padding: 0.5rem 1rem;
+    background-color: var(--brand-lt, #fff);
+    color: var(--brand-teal-dk, #333);
+    font-size: 1rem;
+    line-height: 1.4;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .pswp__caption[hidden] {
+    display: none;
+  }
 </style>
 
 <script>
@@ -240,7 +261,13 @@ const targetCellWidthPx =
     children: "a",
     closeSVG: closeSVGString,
     gallery: ".gallery",
-    padding: { bottom: 30, left: 80, right: 80, top: 30 },
+    // Leaves room under the photo for its caption. Captions wrap onto more lines on narrow screens
+    paddingFn: ({ x }, { element }) => ({
+      bottom: element?.dataset.caption ? (x < 600 ? 130 : 90) : 30,
+      left: 80,
+      right: 80,
+      top: 30,
+    }),
     preloadFirstSlide: true,
     pswpModule: () => import("photoswipe"),
     returnFocus: true,
@@ -251,6 +278,31 @@ const targetCellWidthPx =
   lightbox.on("afterInit", () => {
     lightbox.pswp?.element?.setAttribute("aria-label", "Photo gallery");
     lightbox.pswp?.element?.setAttribute("aria-modal", "true");
+  });
+  lightbox.on("uiRegister", () => {
+    lightbox.pswp?.ui?.registerElement({
+      name: "caption",
+      appendTo: "root",
+      onInit: (el, pswp) => {
+        // Screen readers already get the same details from the photo's alt text
+        el.setAttribute("aria-hidden", "true");
+        const update = () => {
+          const slide = pswp.currSlide;
+          const caption = slide?.data.element?.dataset.caption;
+          el.textContent = caption ?? "";
+          // Hidden while the photo is zoomed in, so that it doesn't cover it
+          el.hidden =
+            !slide || !caption || slide.currZoomLevel > slide.zoomLevels.initial;
+          if (!slide || el.hidden) return;
+          const photoBottom =
+            slide.bounds.center.y + slide.height * slide.zoomLevels.initial;
+          el.style.top = `${photoBottom + 8}px`;
+        };
+        pswp.on("change", update);
+        pswp.on("resize", update);
+        pswp.on("zoomPanUpdate", update);
+      },
+    });
   });
   lightbox.init();
 </script>
